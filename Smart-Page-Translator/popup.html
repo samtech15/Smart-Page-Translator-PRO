@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Page Translator PRO</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div class="brand">
+          <img src="icons/icon48.png" alt="Smart Page Translator PRO" class="brand-icon" />
+          <div class="brand-text">
+            <h1>Smart Page Translator PRO</h1>
+            <p data-i18n="brandTagline">Instant smart translation for Chrome &amp; Brave</p>
+          </div>
+        </div>
+        <label class="switch" data-i18n-title="toggleExtTitle">
+          <input type="checkbox" id="toggle-enabled" />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <nav class="popup-tabs" data-i18n-aria="tabsAriaLabel">
+        <button type="button" class="popup-tab active" id="tab-controls" data-i18n="tabControls">Controls &amp; Settings</button>
+        <button type="button" class="popup-tab" id="tab-about" data-i18n="tabAbout">About Developer</button>
+      </nav>
+
+      <div id="restricted-banner" class="restricted-banner hidden" data-i18n="restrictedBanner">
+        This browser page is protected (settings, extensions, or store), so translation tools cannot be injected here.
+      </div>
+
+      <!-- تبويب التحكم والإعدادات -->
+      <div id="view-controls" class="view-stack">
+        <section class="card">
+          <div class="site-scope-bar">
+            <div>
+              <span class="site-scope-title" data-i18n="siteScopeTitle">Customization scope</span>
+              <span class="site-scope-host" id="current-site-host" dir="ltr">Global</span>
+            </div>
+            <label class="inline-check">
+              <input type="checkbox" id="toggle-site-override" />
+              <span data-i18n="siteScopeOnly">This site only</span>
+            </label>
+          </div>
+
+          <div class="field-group">
+            <label for="select-interface-lang" data-i18n="interfaceLanguageLabel">Interface Language</label>
+            <select id="select-interface-lang" class="select-input"></select>
+          </div>
+
+          <div class="field-group">
+            <label for="select-target-lang" data-i18n="targetLangLabel">Target Language</label>
+            <select id="select-target-lang" class="select-input"></select>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label" data-i18n="styleLabel">Personal Translation Style</span>
+            <div class="segmented-3" role="radiogroup" data-i18n-aria="styleLabel">
+              <button type="button" class="seg-btn" id="btn-style-natural" data-i18n="styleNatural">Natural</button>
+              <button type="button" class="seg-btn" id="btn-style-formal" data-i18n="styleFormal">Formal</button>
+              <button type="button" class="seg-btn" id="btn-style-simple" data-i18n="styleSimple">Simple</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label" data-i18n="modeLabel">Display Mode</span>
+            <div class="segmented-4" role="radiogroup" data-i18n-aria="modeLabel">
+              <button type="button" class="seg-btn" id="btn-mode-original" data-i18n="modeOriginal">Original</button>
+              <button type="button" class="seg-btn" id="btn-mode-replace" data-i18n="modeReplace">Translated</button>
+              <button type="button" class="seg-btn" id="btn-mode-bilingual" data-i18n="modeBilingual">Bilingual</button>
+              <button type="button" class="seg-btn" id="btn-mode-overlay" data-i18n="modeOverlay">Overlay</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label" data-i18n="widgetAppearanceLabel">Floating Icon Size &amp; Opacity</span>
+            <div class="appearance-row">
+              <div class="segmented-3 compact">
+                <button type="button" class="seg-btn" id="btn-size-sm" data-i18n="sizeSm">Small</button>
+                <button type="button" class="seg-btn" id="btn-size-md" data-i18n="sizeMd">Medium</button>
+                <button type="button" class="seg-btn" id="btn-size-lg" data-i18n="sizeLg">Large</button>
+              </div>
+              <input type="range" id="range-opacity" min="0.45" max="1" step="0.05" data-i18n-title="opacityTitle" />
+            </div>
+          </div>
+
+          <div class="toggle-row">
+            <div class="toggle-copy">
+              <span class="toggle-title" data-i18n="showWidgetTitle">Show Floating Icon</span>
+              <span class="toggle-desc" data-i18n="showWidgetDesc">Restore it if hidden from the page</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-show-widget" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="toggle-row">
+            <div class="toggle-copy">
+              <span class="toggle-title" data-i18n="showOriginalTitle">Show Original Text with Translation</span>
+              <span class="toggle-desc" data-i18n="showOriginalDesc">Inside selection popup &amp; context menu</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-show-original" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="toggle-row">
+            <div class="toggle-copy">
+              <span class="toggle-title" data-i18n="autoRestoreTitle">Auto-Restore Last Session</span>
+              <span class="toggle-desc" data-i18n="autoRestoreDesc">Restore saved translations on revisit</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-auto-restore" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="toggle-row">
+            <div class="toggle-copy">
+              <span class="toggle-title" data-i18n="autoTranslateTitle">Auto-Translate</span>
+              <span class="toggle-desc" data-i18n="autoTranslateDesc">Automatically translate foreign pages on open</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-auto-translate" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="toggle-row">
+            <div class="toggle-copy">
+              <span class="toggle-title" data-i18n="hoverTranslateTitle">Translate on Hover</span>
+              <span class="toggle-desc" data-i18n="hoverTranslateDesc">Show quick translation when hovering paragraphs</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-hover-translate" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="toggle-row">
+            <div class="toggle-copy">
+              <span class="toggle-title" data-i18n="uiControlsTitle">Translate Menus &amp; Buttons</span>
+              <span class="toggle-desc" data-i18n="uiControlsDesc">Include menus, tables, and interactive buttons</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-ui-controls" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="actions-bar">
+          <button type="button" id="btn-translate-now" class="btn-primary" data-i18n="translateNow">Translate Current Page</button>
+          <div class="actions-split">
+            <button type="button" id="btn-restore-session" class="btn-secondary" data-i18n="restoreSession">Restore Session</button>
+            <button type="button" id="btn-open-options" class="btn-secondary" data-i18n="advancedSettings">Advanced Settings</button>
+          </div>
+          <div class="storage-bar">
+            <span id="storage-stats"></span>
+            <button type="button" id="btn-restore-defaults" class="link-muted" data-i18n="restoreDefaults">Reset Defaults</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- تبويب About Developer -->
+      <div id="view-about" class="view-stack hidden">
+        <section class="card about-card">
+          <div class="about-logo-row">
+            <img src="icons/icon128.png" alt="Smart Page Translator PRO" class="about-logo" />
+            <div>
+              <h2>Smart Page Translator PRO</h2>
+              <span class="version-line" data-i18n="versionLabel">Version 3.0.0 · Manifest V3</span>
+            </div>
+          </div>
+
+          <div class="about-dev-box">
+            <span class="about-label" data-i18n="developerLabel">Developer</span>
+            <span class="dev-signature" dir="ltr">✦ 𝑺𝒂𝒎𝑨𝑩𝑫𝑬𝑵𝑵𝑶𝑼𝑹 ✦</span>
+          </div>
+
+          <p class="about-desc" data-i18n="aboutDesc">Smart translation experience for every webpage.</p>
+          <p class="about-sign" data-i18n="aboutDesignedBy">Designed &amp; Developed by SamABDENNOUR.</p>
+
+          <div class="actions-split">
+            <button type="button" id="btn-open-about-page" class="btn-secondary" data-i18n="openAboutPage">About Page</button>
+            <button type="button" id="btn-open-welcome-page" class="btn-secondary" data-i18n="openWelcomePage">Welcome Guide</button>
+          </div>
+        </section>
+      </div>
+
+      <footer class="popup-footer">
+        <span id="status-message" class="status-message" aria-live="polite"></span>
+        <div class="dev-footer-brand">
+          <span class="dev-signature small" dir="ltr">✦ 𝑺𝒂𝒎𝑨𝑩𝑫𝑬𝑵𝑵𝑶𝑼𝑹 ✦</span>
+          <span class="crafted-line" data-i18n="craftedWithPassion">Crafted with Passion by SamABDENNOUR</span>
+        </div>
+      </footer>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,749 @@
+{
+  "extDescription": {
+    "message": "Traduction intelligente pour chaque page web — widget flottant, menu contextuel, 4 modes d’affichage, OCR et règles par site."
+  },
+  "actionTitle": {
+    "message": "Smart Page Translator PRO — Paramètres"
+  },
+  "brandTagline": {
+    "message": "Traduction instantanée intelligente pour Chrome & Brave"
+  },
+  "versionLabel": {
+    "message": "Version 3.0.0 · Manifest V3"
+  },
+  "proVersionShort": {
+    "message": "PRO v3.0"
+  },
+  "interfaceLanguageLabel": {
+    "message": "Langue de l’interface"
+  },
+  "interfaceLanguageDesc": {
+    "message": "Détection automatique du navigateur ou choix manuel"
+  },
+  "interfaceLangAuto": {
+    "message": "Automatique (Langue du navigateur)"
+  },
+  "interfaceLanguageUpdated": {
+    "message": "Langue de l’interface mise à jour"
+  },
+  "toggleExtTitle": {
+    "message": "Activer ou désactiver l’extension"
+  },
+  "tabsAriaLabel": {
+    "message": "Sections de la fenêtre"
+  },
+  "tabControls": {
+    "message": "Contrôles et paramètres"
+  },
+  "tabAbout": {
+    "message": "À propos du développeur"
+  },
+  "restrictedBanner": {
+    "message": "Cette page du navigateur est protégée (paramètres, extensions ou boutique) ; les outils de traduction ne peuvent pas y être injectés."
+  },
+  "restrictedHost": {
+    "message": "Page navigateur protégée"
+  },
+  "siteScopeTitle": {
+    "message": "Portée des réglages"
+  },
+  "siteScopeGlobal": {
+    "message": "Global (Tous les sites)"
+  },
+  "siteScopeOnly": {
+    "message": "Ce site uniquement"
+  },
+  "siteOverrideEnabled": {
+    "message": "Réglages personnalisés activés pour $1"
+  },
+  "siteOverrideDisabled": {
+    "message": "Retour aux paramètres globaux"
+  },
+  "targetLangLabel": {
+    "message": "Langue cible"
+  },
+  "sourceLabelPrefix": {
+    "message": "Source :"
+  },
+  "autoDetect": {
+    "message": "Détection auto"
+  },
+  "autoDetectWithLang": {
+    "message": "Détection auto ($1)"
+  },
+  "styleLabel": {
+    "message": "Style de traduction"
+  },
+  "styleNatural": {
+    "message": "Naturel"
+  },
+  "styleFormal": {
+    "message": "Formel"
+  },
+  "styleSimple": {
+    "message": "Simple"
+  },
+  "styleNaturalOpt": {
+    "message": "Naturel (Équilibré)"
+  },
+  "styleFormalOpt": {
+    "message": "Formel (Professionnel)"
+  },
+  "styleSimpleOpt": {
+    "message": "Simple (Facile à lire)"
+  },
+  "modeLabel": {
+    "message": "Mode d’affichage"
+  },
+  "modeOriginal": {
+    "message": "Original"
+  },
+  "modeReplace": {
+    "message": "Traduit"
+  },
+  "modeBilingual": {
+    "message": "Bilingue"
+  },
+  "modeOverlay": {
+    "message": "Superposé"
+  },
+  "modeOriginalOpt": {
+    "message": "Afficher le texte original"
+  },
+  "modeReplaceOpt": {
+    "message": "Texte traduit (Remplacer)"
+  },
+  "modeBilingualOpt": {
+    "message": "Vue bilingue (Original + Traduction)"
+  },
+  "modeOverlayOpt": {
+    "message": "Couche flottante (Overlay)"
+  },
+  "widgetAppearanceLabel": {
+    "message": "Taille et opacité de l’icône flottante"
+  },
+  "sizeSm": {
+    "message": "Petit"
+  },
+  "sizeMd": {
+    "message": "Moyen"
+  },
+  "sizeLg": {
+    "message": "Grand"
+  },
+  "opacityTitle": {
+    "message": "Opacité de l’icône"
+  },
+  "showWidgetTitle": {
+    "message": "Afficher l’icône flottante"
+  },
+  "showWidgetDesc": {
+    "message": "La réafficher si elle a été masquée"
+  },
+  "showOriginalTitle": {
+    "message": "Afficher l’original avec la traduction"
+  },
+  "showOriginalDesc": {
+    "message": "Dans la fenêtre de sélection et menu contextuel"
+  },
+  "autoRestoreTitle": {
+    "message": "Restaurer la session automatiquement"
+  },
+  "autoRestoreDesc": {
+    "message": "Rétablir les traductions enregistrées"
+  },
+  "autoTranslateTitle": {
+    "message": "Traduction automatique"
+  },
+  "autoTranslateDesc": {
+    "message": "Traduire automatiquement les pages étrangères"
+  },
+  "hoverTranslateTitle": {
+    "message": "Traduire au survol"
+  },
+  "hoverTranslateDesc": {
+    "message": "Afficher une traduction rapide au survol"
+  },
+  "uiControlsTitle": {
+    "message": "Traduire menus et boutons"
+  },
+  "uiControlsDesc": {
+    "message": "Inclure menus, tableaux et boutons interactifs"
+  },
+  "translateNow": {
+    "message": "Traduire cette page"
+  },
+  "restoreSession": {
+    "message": "Restaurer la session"
+  },
+  "advancedSettings": {
+    "message": "Paramètres avancés"
+  },
+  "storageStats": {
+    "message": "Cache : $1 textes · $2 sessions"
+  },
+  "restoreDefaults": {
+    "message": "Réinitialiser"
+  },
+  "openAboutPage": {
+    "message": "Page À propos"
+  },
+  "openWelcomePage": {
+    "message": "Guide de bienvenue"
+  },
+  "developerLabel": {
+    "message": "Développeur"
+  },
+  "aboutDesc": {
+    "message": "Une expérience de traduction intelligente pour chaque page web."
+  },
+  "aboutDesignedBy": {
+    "message": "Conçu et développé par SamABDENNOUR."
+  },
+  "craftedWithPassion": {
+    "message": "Crafted with Passion by SamABDENNOUR"
+  },
+  "fabTitle": {
+    "message": "Ouvrir ou fermer Smart Page Translator PRO (Glisser pour déplacer)"
+  },
+  "fabLabel": {
+    "message": "Traduire"
+  },
+  "panelAriaLabel": {
+    "message": "Menu de traduction professionnel"
+  },
+  "btnMiniTitle": {
+    "message": "Réduire ou agrandir l’icône"
+  },
+  "btnCloseTitle": {
+    "message": "Fermer la fenêtre"
+  },
+  "readyToTranslate": {
+    "message": "Prêt à traduire"
+  },
+  "btnTranslateFull": {
+    "message": "Traduire toute la page"
+  },
+  "btnStopTranslate": {
+    "message": "Arrêter la traduction"
+  },
+  "btnToggleShowTrans": {
+    "message": "Afficher la traduction"
+  },
+  "btnToggleShowOrig": {
+    "message": "Afficher l’original (Basculer)"
+  },
+  "btnToggleDefault": {
+    "message": "Basculer : Original / Traduction"
+  },
+  "btnResumeMidway": {
+    "message": "Reprendre la traduction"
+  },
+  "btnRestoreLastSession": {
+    "message": "Restaurer la dernière session"
+  },
+  "btnSelection": {
+    "message": "Traduire la sélection"
+  },
+  "btnImages": {
+    "message": "Traduire les images (OCR)"
+  },
+  "btnRestorePage": {
+    "message": "Restaurer la page originale"
+  },
+  "btnSettingsPage": {
+    "message": "Page des paramètres"
+  },
+  "chkSiteOverride": {
+    "message": "Enregistrer uniquement pour ce site"
+  },
+  "chkHoverTranslate": {
+    "message": "Traduire au survol de la souris"
+  },
+  "chkUiControls": {
+    "message": "Traduire menus, boutons et tableaux"
+  },
+  "lblIconOpacity": {
+    "message": "Opacité de l’icône"
+  },
+  "btnHidePerm": {
+    "message": "Masquer l’icône (réactiver depuis la barre)"
+  },
+  "btnAboutTitle": {
+    "message": "À propos du développeur SamABDENNOUR"
+  },
+  "statusEnabled": {
+    "message": "Extension activée"
+  },
+  "statusDisabled": {
+    "message": "Extension désactivée"
+  },
+  "statusLangSaved": {
+    "message": "Langue enregistrée"
+  },
+  "statusStyleNatural": {
+    "message": "Style : Naturel"
+  },
+  "statusStyleFormal": {
+    "message": "Style : Formel"
+  },
+  "statusStyleSimple": {
+    "message": "Style : Simple"
+  },
+  "statusModeOriginal": {
+    "message": "Affichage du texte original (traduction conservée)"
+  },
+  "statusModeReplace": {
+    "message": "Mode d’affichage : Traduit"
+  },
+  "statusModeBilingual": {
+    "message": "Vue bilingue : Original + Traduction"
+  },
+  "statusModeOverlay": {
+    "message": "Mode d’affichage : Couche flottante"
+  },
+  "statusSizeSm": {
+    "message": "Taille : Petite"
+  },
+  "statusSizeMd": {
+    "message": "Taille : Moyenne"
+  },
+  "statusSizeLg": {
+    "message": "Taille : Grande"
+  },
+  "statusWidgetShown": {
+    "message": "Icône affichée"
+  },
+  "statusWidgetHidden": {
+    "message": "Icône masquée"
+  },
+  "statusPrefSaved": {
+    "message": "Préférence enregistrée"
+  },
+  "statusAutoRestoreUpdated": {
+    "message": "Restauration auto mise à jour"
+  },
+  "statusAutoTranslateUpdated": {
+    "message": "Traduction auto mise à jour"
+  },
+  "statusHoverUpdated": {
+    "message": "Traduction au survol mise à jour"
+  },
+  "statusUiControlsUpdated": {
+    "message": "Traduction des menus mise à jour"
+  },
+  "statusPageTranslateStarted": {
+    "message": "Traduction de la page lancée"
+  },
+  "statusPageProtected": {
+    "message": "Impossible de traduire cette page protégée"
+  },
+  "statusRestoreSent": {
+    "message": "Commande de restauration envoyée"
+  },
+  "statusTabUnreachable": {
+    "message": "Impossible d’accéder à la page actuelle"
+  },
+  "statusDefaultsRestored": {
+    "message": "Paramètres par défaut restaurés"
+  },
+  "statusExtDisabledInSettings": {
+    "message": "L’extension est désactivée dans les paramètres"
+  },
+  "statusScanningPage": {
+    "message": "Analyse des textes de la page..."
+  },
+  "statusResumingTranslation": {
+    "message": "Reprise de la traduction..."
+  },
+  "statusTranslatingProgress": {
+    "message": "Traduction... ($1 sur $2)"
+  },
+  "statusTranslationComplete": {
+    "message": "Traduction de la page terminée"
+  },
+  "statusNoNewTexts": {
+    "message": "Aucun nouveau texte à traduire"
+  },
+  "statusAllTextsTranslated": {
+    "message": "Tous les textes ont été traduits"
+  },
+  "statusNoEligibleTexts": {
+    "message": "Aucun texte traduisible trouvé"
+  },
+  "statusTempErrorRetry": {
+    "message": "Traduction temporairement indisponible, réessayez"
+  },
+  "statusPausedMidway": {
+    "message": "Traduction en pause — vous pouvez reprendre"
+  },
+  "statusTranslationStopped": {
+    "message": "Traduction arrêtée"
+  },
+  "statusOriginalRestored": {
+    "message": "Page originale restaurée"
+  },
+  "statusSessionRestored": {
+    "message": "Session restaurée ($1 textes)"
+  },
+  "statusSelectTextFirst": {
+    "message": "Sélectionnez d’abord un texte sur la page"
+  },
+  "statusTranslating": {
+    "message": "Traduction en cours..."
+  },
+  "statusSelectionDone": {
+    "message": "Texte sélectionné traduit"
+  },
+  "statusSelectionError": {
+    "message": "Échec de traduction de la sélection"
+  },
+  "statusConnectionError": {
+    "message": "Impossible de joindre le service de traduction. Vérifiez votre connexion."
+  },
+  "statusLongTextError": {
+    "message": "Échec de traduction du texte long"
+  },
+  "statusImgScanning": {
+    "message": "Analyse des images et extraction (OCR)..."
+  },
+  "statusImgProgress": {
+    "message": "Analyse des images ($1 sur $2)"
+  },
+  "statusImgNone": {
+    "message": "Aucune image éligible sur cette page"
+  },
+  "statusImgDoneCount": {
+    "message": "$1 sur $2 images traduites"
+  },
+  "statusImgReadyClick": {
+    "message": "$1 images prêtes — cliquez sur une image pour traduire son texte"
+  },
+  "statusImgError": {
+    "message": "Impossible de traiter les images"
+  },
+  "statusEngineNoResponse": {
+    "message": "Le moteur d’arrière-plan n’a pas répondu"
+  },
+  "overlayCardTitle": {
+    "message": "Traduction instantanée ($1)"
+  },
+  "popoverTitle": {
+    "message": "Traduction du texte sélectionné"
+  },
+  "popoverTitleError": {
+    "message": "Échec de traduction"
+  },
+  "popoverTargetLangAria": {
+    "message": "Changer la langue cible"
+  },
+  "closeLabel": {
+    "message": "Fermer"
+  },
+  "copyTranslation": {
+    "message": "Copier la traduction"
+  },
+  "copyOriginal": {
+    "message": "Copier l’original"
+  },
+  "copiedDone": {
+    "message": "Copié"
+  },
+  "listenBtn": {
+    "message": "🔊 Écouter"
+  },
+  "replaceBtn": {
+    "message": "Remplacer"
+  },
+  "ocrModalTitle": {
+    "message": "Traduction de texte d’image (OCR)"
+  },
+  "ocrExtractedLabel": {
+    "message": "Texte extrait de l’image :"
+  },
+  "ocrTextareaPlaceholder": {
+    "message": "Saisissez ou modifiez le texte de l’image..."
+  },
+  "ocrTranslationLabel": {
+    "message": "Traduction ($1) :"
+  },
+  "ocrNotTranslatedYet": {
+    "message": "Pas encore traduit."
+  },
+  "ocrHintManual": {
+    "message": "Remarque : TextDetector natif n’est pas activé ; vous pouvez coller le texte ici ou configurer un fournisseur OCR dans les paramètres."
+  },
+  "ocrHintEngine": {
+    "message": "Moteur utilisé : $1"
+  },
+  "ocrEngineBrowser": {
+    "message": "OCR natif du navigateur"
+  },
+  "ocrEngineCustom": {
+    "message": "Fournisseur OCR personnalisé"
+  },
+  "ocrBtnApply": {
+    "message": "Traduire et épingler"
+  },
+  "ocrBtnHide": {
+    "message": "Masquer la légende"
+  },
+  "ocrClickBadge": {
+    "message": "Cliquer pour traduire l’image (OCR)"
+  },
+  "ctxSelPreferred": {
+    "message": "🌐 Traduire la sélection ($1)"
+  },
+  "ctxSelAr": {
+    "message": "🇸🇦 Traduire en arabe"
+  },
+  "ctxSelEn": {
+    "message": "🇬🇧 Traduire en anglais"
+  },
+  "ctxSelFr": {
+    "message": "🇫🇷 Traduire en français"
+  },
+  "ctxSelEs": {
+    "message": "🇪🇸 Traduire en espagnol"
+  },
+  "ctxSelChooseLang": {
+    "message": "⚙️ Choisir la langue"
+  },
+  "ctxPagePreferred": {
+    "message": "🌐 Traduire toute la page ($1)"
+  },
+  "ctxPageAr": {
+    "message": "🇸🇦 Traduire la page en arabe"
+  },
+  "ctxPageEn": {
+    "message": "🇬🇧 Traduire la page en anglais"
+  },
+  "ctxPageChooseLang": {
+    "message": "⚙️ Choisir une autre langue"
+  },
+  "ctxPageRestore": {
+    "message": "↩️ Restaurer le texte original"
+  },
+  "optionsTitle": {
+    "message": "Paramètres — Smart Page Translator PRO"
+  },
+  "optionsSubtitle": {
+    "message": "Paramètres complets et personnalisation"
+  },
+  "navSettings": {
+    "message": "Paramètres"
+  },
+  "navAbout": {
+    "message": "À propos & Développeur"
+  },
+  "navWelcome": {
+    "message": "Écran de bienvenue"
+  },
+  "secPersonalTitle": {
+    "message": "Préférences de traduction personnelles"
+  },
+  "optDefaultTargetLang": {
+    "message": "Langue par défaut préférée"
+  },
+  "optStyleLabel": {
+    "message": "Style de traduction"
+  },
+  "optModeLabel": {
+    "message": "Mode d’affichage par défaut"
+  },
+  "optSizeLabel": {
+    "message": "Taille de l’icône flottante"
+  },
+  "optShowOriginalFull": {
+    "message": "Afficher le texte original avec la traduction dans la fenêtre de sélection et le menu contextuel"
+  },
+  "optAutoTranslateFull": {
+    "message": "Activer la traduction automatique sur les sites étrangers"
+  },
+  "optAutoRestoreFull": {
+    "message": "Restaurer automatiquement la dernière session de traduction au retour"
+  },
+  "optHoverFull": {
+    "message": "Traduire les paragraphes au survol de la souris"
+  },
+  "optUiControlsFull": {
+    "message": "Traduire les menus, boutons et tableaux"
+  },
+  "optShowWidgetFull": {
+    "message": "Afficher l’icône flottante sur les pages web"
+  },
+  "secOcrTitle": {
+    "message": "Fournisseurs de traduction et OCR (Optionnel)"
+  },
+  "optOcrEndpoint": {
+    "message": "URL OCR personnalisée (Optionnel)"
+  },
+  "optOcrKey": {
+    "message": "Clé API OCR (Optionnel)"
+  },
+  "optOcrKeyPlaceholder": {
+    "message": "Clé API (si requise)"
+  },
+  "btnSaveSettings": {
+    "message": "Enregistrer"
+  },
+  "btnClearCache": {
+    "message": "Vider le cache et sessions"
+  },
+  "secSitesTitle": {
+    "message": "Paramètres par site"
+  },
+  "thSite": {
+    "message": "Site"
+  },
+  "thLang": {
+    "message": "Langue"
+  },
+  "thMode": {
+    "message": "Mode"
+  },
+  "thStyle": {
+    "message": "Style"
+  },
+  "thAction": {
+    "message": "Action"
+  },
+  "btnDelete": {
+    "message": "Supprimer"
+  },
+  "noSiteOverrides": {
+    "message": "Aucun site personnalisé — configurez un site depuis le popup ou le widget flottant."
+  },
+  "siteOverrideDeleted": {
+    "message": "Paramètres supprimés pour $1"
+  },
+  "settingsSavedSuccess": {
+    "message": "Tous les paramètres enregistrés et menu contextuel mis à jour"
+  },
+  "cacheClearedMsg": {
+    "message": "Cache et sessions effacés"
+  },
+  "aboutTitle": {
+    "message": "À propos — Smart Page Translator PRO"
+  },
+  "aboutSubtitle": {
+    "message": "Informations sur l’extension et le développeur"
+  },
+  "btnOpenSettingsPage": {
+    "message": "Ouvrir les paramètres"
+  },
+  "btnQuickStart": {
+    "message": "Guide de démarrage rapide"
+  },
+  "aboutFeaturesTitle": {
+    "message": "Fonctionnalités principales"
+  },
+  "feat1Title": {
+    "message": "1. Traduction par clic droit"
+  },
+  "feat1Desc": {
+    "message": "Traduisez un texte ou toute la page via le menu contextuel avec copie et synthèse vocale."
+  },
+  "feat2Title": {
+    "message": "2. Icône flottante intelligente"
+  },
+  "feat2Desc": {
+    "message": "Déplacez, réduisez, redimensionnez, ajustez l’opacité, masquez ou réactivez depuis la barre."
+  },
+  "feat3Title": {
+    "message": "3. Modes d’affichage + OCR"
+  },
+  "feat3Desc": {
+    "message": "Basculez entre Original, Traduit, Bilingue et Couche flottante, plus extraction OCR."
+  },
+  "feat4Title": {
+    "message": "4. Sessions & Règles par site"
+  },
+  "feat4Desc": {
+    "message": "Sauvegarde automatique, reprise en cours de page et réglages personnalisés par site."
+  },
+  "welcomeTitle": {
+    "message": "Bienvenue dans Smart Page Translator PRO"
+  },
+  "welcomeSubtitle": {
+    "message": "Écran de bienvenue"
+  },
+  "welcomeHeadline": {
+    "message": "Bienvenue dans Smart Page Translator PRO"
+  },
+  "welcomeBody": {
+    "message": "L’extension est installée et prête. Traduisez n’importe quelle page web ou sélectionnez un texte et faites un clic droit pour une traduction instantanée avec lecture audio."
+  },
+  "welcomeCtaSettings": {
+    "message": "Personnaliser vos paramètres"
+  },
+  "welcomeQuickTipsTitle": {
+    "message": "Méthodes de traduction rapide"
+  },
+  "tip1Title": {
+    "message": "1. Menu contextuel"
+  },
+  "tip1Desc": {
+    "message": "Sélectionnez un mot ou paragraphe et faites un clic droit pour traduire ou écouter, ou cliquez n’importe où pour traduire toute la page."
+  },
+  "tip2Title": {
+    "message": "2. Icône flottante intelligente"
+  },
+  "tip2Desc": {
+    "message": "Apparaît en bas à droite ; déplacez-la partout, passez entre Original, Traduit, Bilingue et Couche flottante."
+  },
+  "langName_ar": {
+    "message": "Arabe"
+  },
+  "langName_en": {
+    "message": "Anglais"
+  },
+  "langName_fr": {
+    "message": "Français"
+  },
+  "langName_es": {
+    "message": "Espagnol"
+  },
+  "langName_de": {
+    "message": "Allemand"
+  },
+  "langName_it": {
+    "message": "Italien"
+  },
+  "langName_tr": {
+    "message": "Turc"
+  },
+  "langName_zh_CN": {
+    "message": "Chinois simplifié"
+  },
+  "langName_ja": {
+    "message": "Japonais"
+  },
+  "langName_ko": {
+    "message": "Coréen"
+  },
+  "langName_ru": {
+    "message": "Russe"
+  },
+  "langName_pt": {
+    "message": "Portugais"
+  },
+  "langName_nl": {
+    "message": "Néerlandais"
+  },
+  "langName_hi": {
+    "message": "Hindi"
+  },
+  "langName_id": {
+    "message": "Indonésien"
+  },
+  "btnHideQuickTitle": {
+    "message": "Masquer l'icône flottante"
+  },
+  "btnShowFloatingWidget": {
+    "message": "Afficher l'icône flottante"
+  },
+  "ctxPageToggleWidget": {
+    "message": "✨ Afficher / Masquer l'icône flottante"
+  }
+}

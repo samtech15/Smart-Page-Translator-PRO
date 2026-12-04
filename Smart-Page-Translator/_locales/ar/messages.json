@@ -1,0 +1,749 @@
+{
+  "extDescription": {
+    "message": "تجربة ترجمة ذكية لكل صفحة ويب — أيقونة عائمة، قائمة الفأرة اليمنى، 4 أوضاع عرض، OCR للصور، وتخصيص كل موقع."
+  },
+  "actionTitle": {
+    "message": "Smart Page Translator PRO — إعدادات الترجمة"
+  },
+  "brandTagline": {
+    "message": "ترجمة فورية ذكية لمتصفحي Chrome وBrave"
+  },
+  "versionLabel": {
+    "message": "الإصدار 3.0.0 · Manifest V3"
+  },
+  "proVersionShort": {
+    "message": "PRO v3.0"
+  },
+  "interfaceLanguageLabel": {
+    "message": "لغة واجهة الإضافة"
+  },
+  "interfaceLanguageDesc": {
+    "message": "اكتشاف تلقائي من المتصفح أو اختيار يدوي"
+  },
+  "interfaceLangAuto": {
+    "message": "تلقائي (لغة المتصفح)"
+  },
+  "interfaceLanguageUpdated": {
+    "message": "تم تحديث لغة واجهة الإضافة"
+  },
+  "toggleExtTitle": {
+    "message": "تشغيل أو إيقاف الإضافة"
+  },
+  "tabsAriaLabel": {
+    "message": "أقسام النافذة"
+  },
+  "tabControls": {
+    "message": "التحكم والإعدادات"
+  },
+  "tabAbout": {
+    "message": "حول المطور"
+  },
+  "restrictedBanner": {
+    "message": "هذه الصفحة محمية من قِبل المتصفح (مثل صفحات الإعدادات أو المتجر)، ولا يسمح المتصفح بحقن أدوات الترجمة بداخلها."
+  },
+  "restrictedHost": {
+    "message": "صفحة متصفح محمية"
+  },
+  "siteScopeTitle": {
+    "message": "نطاق التخصيص"
+  },
+  "siteScopeGlobal": {
+    "message": "عام (جميع المواقع)"
+  },
+  "siteScopeOnly": {
+    "message": "لهذا الموقع فقط"
+  },
+  "siteOverrideEnabled": {
+    "message": "تم تفعيل التخصيص لموقع $1"
+  },
+  "siteOverrideDisabled": {
+    "message": "تمت العودة للإعدادات العامة"
+  },
+  "targetLangLabel": {
+    "message": "اللغة المستهدفة"
+  },
+  "sourceLabelPrefix": {
+    "message": "الأصلية:"
+  },
+  "autoDetect": {
+    "message": "اكتشاف تلقائي"
+  },
+  "autoDetectWithLang": {
+    "message": "اكتشاف تلقائي ($1)"
+  },
+  "styleLabel": {
+    "message": "أسلوب الترجمة الشخصي"
+  },
+  "styleNatural": {
+    "message": "طبيعي"
+  },
+  "styleFormal": {
+    "message": "رسمي"
+  },
+  "styleSimple": {
+    "message": "بسيط"
+  },
+  "styleNaturalOpt": {
+    "message": "طبيعي (متوازن)"
+  },
+  "styleFormalOpt": {
+    "message": "رسمي (مهني ومنضبط)"
+  },
+  "styleSimpleOpt": {
+    "message": "بسيط (سهل القراءة)"
+  },
+  "modeLabel": {
+    "message": "وضع ترجمة النصوص"
+  },
+  "modeOriginal": {
+    "message": "الأصلي"
+  },
+  "modeReplace": {
+    "message": "الترجمة"
+  },
+  "modeBilingual": {
+    "message": "ثنائي"
+  },
+  "modeOverlay": {
+    "message": "عائمة"
+  },
+  "modeOriginalOpt": {
+    "message": "عرض النص الأصلي"
+  },
+  "modeReplaceOpt": {
+    "message": "النص المترجم (استبدال)"
+  },
+  "modeBilingualOpt": {
+    "message": "العرض الثنائي (الأصلي + الترجمة)"
+  },
+  "modeOverlayOpt": {
+    "message": "طبقة عائمة (Overlay)"
+  },
+  "widgetAppearanceLabel": {
+    "message": "حجم وشفافية الأيقونة العائمة"
+  },
+  "sizeSm": {
+    "message": "صغير"
+  },
+  "sizeMd": {
+    "message": "متوسط"
+  },
+  "sizeLg": {
+    "message": "كبير"
+  },
+  "opacityTitle": {
+    "message": "شفافية الأيقونة"
+  },
+  "showWidgetTitle": {
+    "message": "إظهار الأيقونة العائمة"
+  },
+  "showWidgetDesc": {
+    "message": "إعادة إظهارها إذا تم إخفاؤها من الصفحة"
+  },
+  "showOriginalTitle": {
+    "message": "عرض النص الأصلي مع الترجمة"
+  },
+  "showOriginalDesc": {
+    "message": "في نافذة التحديد وقائمة الفأرة اليمنى"
+  },
+  "autoRestoreTitle": {
+    "message": "استعادة آخر جلسة تلقائياً"
+  },
+  "autoRestoreDesc": {
+    "message": "استرجاع الترجمة المحفوظة عند العودة للصفحة"
+  },
+  "autoTranslateTitle": {
+    "message": "الترجمة التلقائية"
+  },
+  "autoTranslateDesc": {
+    "message": "ترجمة الصفحات الأجنبية تلقائياً عند فتحها"
+  },
+  "hoverTranslateTitle": {
+    "message": "ترجمة عند تمرير الماوس"
+  },
+  "hoverTranslateDesc": {
+    "message": "عرض ترجمة سريعة بالوقوف على الفقرات"
+  },
+  "uiControlsTitle": {
+    "message": "ترجمة القوائم والأزرار"
+  },
+  "uiControlsDesc": {
+    "message": "تضمين القوائم والجداول والأزرار التفاعلية"
+  },
+  "translateNow": {
+    "message": "ترجمة الصفحة الحالية"
+  },
+  "restoreSession": {
+    "message": "استعادة الجلسة"
+  },
+  "advancedSettings": {
+    "message": "الإعدادات المتقدمة"
+  },
+  "storageStats": {
+    "message": "الذاكرة: $1 نص · $2 جلسة"
+  },
+  "restoreDefaults": {
+    "message": "استعادة الافتراضي"
+  },
+  "openAboutPage": {
+    "message": "صفحة المعلومات"
+  },
+  "openWelcomePage": {
+    "message": "شاشة الترحيب"
+  },
+  "developerLabel": {
+    "message": "المطور"
+  },
+  "aboutDesc": {
+    "message": "Smart translation experience for every webpage."
+  },
+  "aboutDesignedBy": {
+    "message": "Designed & Developed by SamABDENNOUR."
+  },
+  "craftedWithPassion": {
+    "message": "Crafted with Passion by SamABDENNOUR"
+  },
+  "fabTitle": {
+    "message": "فتح أو إغلاق Smart Page Translator PRO (اسحب للتحريك)"
+  },
+  "fabLabel": {
+    "message": "ترجمة"
+  },
+  "panelAriaLabel": {
+    "message": "قائمة الترجمة الاحترافية"
+  },
+  "btnMiniTitle": {
+    "message": "تصغير أو تكبير الأيقونة"
+  },
+  "btnCloseTitle": {
+    "message": "إغلاق النافذة"
+  },
+  "readyToTranslate": {
+    "message": "جاهز للترجمة"
+  },
+  "btnTranslateFull": {
+    "message": "ترجمة الصفحة بالكامل"
+  },
+  "btnStopTranslate": {
+    "message": "إيقاف الترجمة"
+  },
+  "btnToggleShowTrans": {
+    "message": "عرض الترجمة المحفوظة"
+  },
+  "btnToggleShowOrig": {
+    "message": "عرض النص الأصلي (تبديل)"
+  },
+  "btnToggleDefault": {
+    "message": "تبديل: النص الأصلي / الترجمة"
+  },
+  "btnResumeMidway": {
+    "message": "متابعة الترجمة من حيث توقفت"
+  },
+  "btnRestoreLastSession": {
+    "message": "استعادة آخر جلسة ترجمة"
+  },
+  "btnSelection": {
+    "message": "ترجمة الجزء المحدد"
+  },
+  "btnImages": {
+    "message": "ترجمة الصور (OCR)"
+  },
+  "btnRestorePage": {
+    "message": "استعادة الصفحة الأصلية"
+  },
+  "btnSettingsPage": {
+    "message": "صفحة الإعدادات"
+  },
+  "chkSiteOverride": {
+    "message": "حفظ الإعدادات لهذا الموقع فقط"
+  },
+  "chkHoverTranslate": {
+    "message": "ترجمة النصوص عند تمرير الماوس"
+  },
+  "chkUiControls": {
+    "message": "ترجمة القوائم والأزرار والجداول"
+  },
+  "lblIconOpacity": {
+    "message": "شفافية الأيقونة"
+  },
+  "btnHidePerm": {
+    "message": "إخفاء الأيقونة نهائياً (يمكن إعادتها من شريط المتصفح)"
+  },
+  "btnAboutTitle": {
+    "message": "حول المطور SamABDENNOUR"
+  },
+  "statusEnabled": {
+    "message": "تم تفعيل الإضافة"
+  },
+  "statusDisabled": {
+    "message": "تم إيقاف الإضافة"
+  },
+  "statusLangSaved": {
+    "message": "تم حفظ اللغة المفضلة"
+  },
+  "statusStyleNatural": {
+    "message": "أسلوب الترجمة: طبيعي"
+  },
+  "statusStyleFormal": {
+    "message": "أسلوب الترجمة: رسمي"
+  },
+  "statusStyleSimple": {
+    "message": "أسلوب الترجمة: بسيط"
+  },
+  "statusModeOriginal": {
+    "message": "عرض النص الأصلي (الترجمة محفوظة)"
+  },
+  "statusModeReplace": {
+    "message": "وضع عرض الترجمة"
+  },
+  "statusModeBilingual": {
+    "message": "وضع العرض الثنائي: الأصلي + الترجمة"
+  },
+  "statusModeOverlay": {
+    "message": "وضع الطبقة العائمة"
+  },
+  "statusSizeSm": {
+    "message": "حجم الأيقونة: صغير"
+  },
+  "statusSizeMd": {
+    "message": "حجم الأيقونة: متوسط"
+  },
+  "statusSizeLg": {
+    "message": "حجم الأيقونة: كبير"
+  },
+  "statusWidgetShown": {
+    "message": "تم إظهار الأيقونة العائمة"
+  },
+  "statusWidgetHidden": {
+    "message": "تم إخفاء الأيقونة العائمة"
+  },
+  "statusPrefSaved": {
+    "message": "تم حفظ تفضيل العرض"
+  },
+  "statusAutoRestoreUpdated": {
+    "message": "تم تحديث استعادة الجلسات"
+  },
+  "statusAutoTranslateUpdated": {
+    "message": "تم تحديث الترجمة التلقائية"
+  },
+  "statusHoverUpdated": {
+    "message": "تم تحديث ترجمة التمرير"
+  },
+  "statusUiControlsUpdated": {
+    "message": "تم تحديث ترجمة القوائم والأزرار"
+  },
+  "statusPageTranslateStarted": {
+    "message": "تم بدء الترجمة في الصفحة"
+  },
+  "statusPageProtected": {
+    "message": "لا يمكن الترجمة في هذه الصفحة المحمية"
+  },
+  "statusRestoreSent": {
+    "message": "تم إرسال أمر استعادة الجلسة"
+  },
+  "statusTabUnreachable": {
+    "message": "تعذر الوصول للصفحة الحالية"
+  },
+  "statusDefaultsRestored": {
+    "message": "تمت استعادة الإعدادات الافتراضية"
+  },
+  "statusExtDisabledInSettings": {
+    "message": "الإضافة متوقفة حالياً من الإعدادات"
+  },
+  "statusScanningPage": {
+    "message": "جارٍ فحص نصوص الصفحة..."
+  },
+  "statusResumingTranslation": {
+    "message": "جارٍ متابعة الترجمة..."
+  },
+  "statusTranslatingProgress": {
+    "message": "جارٍ الترجمة... ($1 من $2)"
+  },
+  "statusTranslationComplete": {
+    "message": "اكتملت ترجمة الصفحة"
+  },
+  "statusNoNewTexts": {
+    "message": "لا توجد نصوص جديدة للترجمة"
+  },
+  "statusAllTextsTranslated": {
+    "message": "تمت ترجمة جميع النصوص بنجاح"
+  },
+  "statusNoEligibleTexts": {
+    "message": "لا توجد نصوص قابلة للترجمة"
+  },
+  "statusTempErrorRetry": {
+    "message": "تعذرت الترجمة مؤقتاً، حاول المتابعة"
+  },
+  "statusPausedMidway": {
+    "message": "توقفت الترجمة مؤقتاً — يمكنك المتابعة"
+  },
+  "statusTranslationStopped": {
+    "message": "تم إيقاف الترجمة"
+  },
+  "statusOriginalRestored": {
+    "message": "تمت استعادة الصفحة الأصلية"
+  },
+  "statusSessionRestored": {
+    "message": "تمت استعادة الجلسة ($1 نصاً)"
+  },
+  "statusSelectTextFirst": {
+    "message": "ظلّل أي نص في الصفحة أولاً لترجمته"
+  },
+  "statusTranslating": {
+    "message": "جارٍ الترجمة..."
+  },
+  "statusSelectionDone": {
+    "message": "تمت ترجمة النص المحدد"
+  },
+  "statusSelectionError": {
+    "message": "تعذرت ترجمة النص المحدد"
+  },
+  "statusConnectionError": {
+    "message": "تعذر الاتصال بخدمة الترجمة. تحقق من الإنترنت وحاول مجدداً."
+  },
+  "statusLongTextError": {
+    "message": "فشل ترجمة النص الطويل"
+  },
+  "statusImgScanning": {
+    "message": "جارٍ فحص الصور واستخراج النصوص (OCR)..."
+  },
+  "statusImgProgress": {
+    "message": "فحص الصور ($1 من $2)"
+  },
+  "statusImgNone": {
+    "message": "لا توجد صور مؤهلة في الصفحة"
+  },
+  "statusImgDoneCount": {
+    "message": "تمت ترجمة $1 من $2 صورة"
+  },
+  "statusImgReadyClick": {
+    "message": "تم تجهيز $1 صورة — انقر على أي صورة لاستخراج نصها وترجمته"
+  },
+  "statusImgError": {
+    "message": "تعذرت معالجة الصور"
+  },
+  "statusEngineNoResponse": {
+    "message": "لم يرد محرك الخلفية"
+  },
+  "overlayCardTitle": {
+    "message": "الترجمة الفورية ($1)"
+  },
+  "popoverTitle": {
+    "message": "ترجمة النص المحدد"
+  },
+  "popoverTitleError": {
+    "message": "تعذرت الترجمة"
+  },
+  "popoverTargetLangAria": {
+    "message": "تغيير اللغة المستهدفة"
+  },
+  "closeLabel": {
+    "message": "إغلاق"
+  },
+  "copyTranslation": {
+    "message": "نسخ الترجمة"
+  },
+  "copyOriginal": {
+    "message": "نسخ الأصلي"
+  },
+  "copiedDone": {
+    "message": "تم النسخ"
+  },
+  "listenBtn": {
+    "message": "🔊 استماع"
+  },
+  "replaceBtn": {
+    "message": "استبدال"
+  },
+  "ocrModalTitle": {
+    "message": "استخراج وترجمة نص الصورة (OCR)"
+  },
+  "ocrExtractedLabel": {
+    "message": "النص المستخرج من الصورة:"
+  },
+  "ocrTextareaPlaceholder": {
+    "message": "أدخل أو عدّل النص الظاهر داخل الصورة لترجمته فوراً..."
+  },
+  "ocrTranslationLabel": {
+    "message": "الترجمة ($1):"
+  },
+  "ocrNotTranslatedYet": {
+    "message": "لم تُجرَ الترجمة بعد."
+  },
+  "ocrHintManual": {
+    "message": "ملاحظة: متصفحك لا يفعّل واجهة TextDetector المحلية ولم يتم ضبط مزود OCR خارجي؛ يمكنك لصق النص الظاهر بالصورة أو ضبط مزود OCR في الإعدادات."
+  },
+  "ocrHintEngine": {
+    "message": "المحرك المستخدم: $1"
+  },
+  "ocrEngineBrowser": {
+    "message": "OCR المحلي بالمتصفح"
+  },
+  "ocrEngineCustom": {
+    "message": "مزود OCR المخصص"
+  },
+  "ocrBtnApply": {
+    "message": "ترجمة النص وتثبيته على الصورة"
+  },
+  "ocrBtnHide": {
+    "message": "إخفاء التسمية"
+  },
+  "ocrClickBadge": {
+    "message": "انقر لترجمة نص الصورة (OCR)"
+  },
+  "ctxSelPreferred": {
+    "message": "🌐 ترجمة النص المحدد ($1)"
+  },
+  "ctxSelAr": {
+    "message": "🇸🇦 ترجمة إلى العربية"
+  },
+  "ctxSelEn": {
+    "message": "🇬🇧 Translate to English"
+  },
+  "ctxSelFr": {
+    "message": "🇫🇷 Traduire en français"
+  },
+  "ctxSelEs": {
+    "message": "🇪🇸 Traducir al español"
+  },
+  "ctxSelChooseLang": {
+    "message": "⚙️ اختيار لغة الترجمة"
+  },
+  "ctxPagePreferred": {
+    "message": "🌐 ترجمة الصفحة بالكامل ($1)"
+  },
+  "ctxPageAr": {
+    "message": "🇸🇦 ترجمة الصفحة إلى العربية"
+  },
+  "ctxPageEn": {
+    "message": "🇬🇧 ترجمة الصفحة إلى الإنجليزية"
+  },
+  "ctxPageChooseLang": {
+    "message": "⚙️ اختيار لغة أخرى"
+  },
+  "ctxPageRestore": {
+    "message": "↩️ استعادة النص الأصلي"
+  },
+  "optionsTitle": {
+    "message": "إعدادات Smart Page Translator PRO"
+  },
+  "optionsSubtitle": {
+    "message": "صفحة الإعدادات والتخصيص الكاملة"
+  },
+  "navSettings": {
+    "message": "الإعدادات"
+  },
+  "navAbout": {
+    "message": "معلومات الإضافة والمطور"
+  },
+  "navWelcome": {
+    "message": "شاشة الترحيب"
+  },
+  "secPersonalTitle": {
+    "message": "الترجمة الشخصية للمستخدم"
+  },
+  "optDefaultTargetLang": {
+    "message": "اللغة الافتراضية المفضلة"
+  },
+  "optStyleLabel": {
+    "message": "أسلوب الترجمة"
+  },
+  "optModeLabel": {
+    "message": "وضع العرض الافتراضي"
+  },
+  "optSizeLabel": {
+    "message": "حجم الأيقونة العائمة"
+  },
+  "optShowOriginalFull": {
+    "message": "عرض النص الأصلي مع الترجمة في نافذة التحديد وقائمة الفأرة اليمنى"
+  },
+  "optAutoTranslateFull": {
+    "message": "تفعيل الترجمة التلقائية عند زيارة المواقع الأجنبية"
+  },
+  "optAutoRestoreFull": {
+    "message": "استعادة آخر جلسة ترجمة تلقائياً عند العودة للصفحة"
+  },
+  "optHoverFull": {
+    "message": "الترجمة عند تمرير الماوس على الفقرات"
+  },
+  "optUiControlsFull": {
+    "message": "ترجمة القوائم والأزرار والجداول"
+  },
+  "optShowWidgetFull": {
+    "message": "إظهار الأيقونة العائمة في الصفحات"
+  },
+  "secOcrTitle": {
+    "message": "مزودات الترجمة وOCR الاختيارية"
+  },
+  "optOcrEndpoint": {
+    "message": "رابط مزود OCR مخصص (اختياري)"
+  },
+  "optOcrKey": {
+    "message": "مفتاح OCR (اختياري)"
+  },
+  "optOcrKeyPlaceholder": {
+    "message": "API Key (إن وُجد)"
+  },
+  "btnSaveSettings": {
+    "message": "حفظ الإعدادات"
+  },
+  "btnClearCache": {
+    "message": "مسح الذاكرة المؤقتة والجلسات"
+  },
+  "secSitesTitle": {
+    "message": "إعدادات المواقع المخصصة (Per-Site Settings)"
+  },
+  "thSite": {
+    "message": "الموقع"
+  },
+  "thLang": {
+    "message": "اللغة"
+  },
+  "thMode": {
+    "message": "الوضع"
+  },
+  "thStyle": {
+    "message": "الأسلوب"
+  },
+  "thAction": {
+    "message": "إجراء"
+  },
+  "btnDelete": {
+    "message": "حذف"
+  },
+  "noSiteOverrides": {
+    "message": "لا توجد مواقع مخصصة بعد — يمكنك التخصيص من نافذة الإضافة أو الأيقونة العائمة."
+  },
+  "siteOverrideDeleted": {
+    "message": "تم حذف تخصيص $1"
+  },
+  "settingsSavedSuccess": {
+    "message": "تم حفظ جميع الإعدادات وتحديث قائمة السياق بنجاح"
+  },
+  "cacheClearedMsg": {
+    "message": "تم مسح الذاكرة المؤقتة وجلسات الصفحات"
+  },
+  "aboutTitle": {
+    "message": "حول المطور — Smart Page Translator PRO"
+  },
+  "aboutSubtitle": {
+    "message": "معلومات الإضافة وهوية المطور"
+  },
+  "btnOpenSettingsPage": {
+    "message": "فتح صفحة الإعدادات"
+  },
+  "btnQuickStart": {
+    "message": "دليل البدء السريع"
+  },
+  "aboutFeaturesTitle": {
+    "message": "أبرز المزايا المضمنة"
+  },
+  "feat1Title": {
+    "message": "1. الترجمة بزر الفأرة الأيمن"
+  },
+  "feat1Desc": {
+    "message": "ترجمة النص المحدد أو الصفحة كاملة عبر Context Menu مع النسخ والاستماع الصوتي."
+  },
+  "feat2Title": {
+    "message": "2. الأيقونة العائمة الذكية"
+  },
+  "feat2Desc": {
+    "message": "تحريك، تصغير، تعديل الشفافية والحجم، إخفاء نهائي، وإعادة إظهار من شريط المتصفح."
+  },
+  "feat3Title": {
+    "message": "3. أوضاع العرض المتعددة + OCR للصور"
+  },
+  "feat3Desc": {
+    "message": "التبديل بين النص الأصلي، الاستبدال، العرض الثنائي، الطبقة العائمة، واستخراج النصوص من الصور."
+  },
+  "feat4Title": {
+    "message": "4. حفظ العمل وتخصيص كل موقع"
+  },
+  "feat4Desc": {
+    "message": "حفظ الجلسات، استئناف الترجمة من حيث توقفت، وتخصيص اللغة والأسلوب لكل موقع."
+  },
+  "welcomeTitle": {
+    "message": "مرحباً بك في Smart Page Translator PRO"
+  },
+  "welcomeSubtitle": {
+    "message": "شاشة الترحيب الأولى"
+  },
+  "welcomeHeadline": {
+    "message": "أهلاً بك في Smart Page Translator PRO"
+  },
+  "welcomeBody": {
+    "message": "تم تثبيت الإضافة بنجاح على متصفحك. يمكنك الآن ترجمة أي صفحة ويب بالكامل، أو تحديد أي نص والضغط بزر الفأرة الأيمن للترجمة الفورية والاستماع الصوتي."
+  },
+  "welcomeCtaSettings": {
+    "message": "تخصيص إعداداتك الآن"
+  },
+  "welcomeQuickTipsTitle": {
+    "message": "طرق الترجمة السريعة"
+  },
+  "tip1Title": {
+    "message": "1. قائمة الفأرة اليمنى"
+  },
+  "tip1Desc": {
+    "message": "حدّد أي كلمة أو فقرة واضغط بزر الفأرة الأيمن لترجمتها فوراً أو الاستماع إليها، أو اضغط في أي مكان لترجمة الصفحة."
+  },
+  "tip2Title": {
+    "message": "2. الأيقونة العائمة الذكية"
+  },
+  "tip2Desc": {
+    "message": "تظهر أسفل يمين الصفحة؛ اسحبها لأي مكان، بدّل بين الأصلي والاستبدال والثنائي والطبقة العائمة، وتابع الترجمة دون فقدان تقدمك."
+  },
+  "langName_ar": {
+    "message": "العربية"
+  },
+  "langName_en": {
+    "message": "الإنجليزية"
+  },
+  "langName_fr": {
+    "message": "الفرنسية"
+  },
+  "langName_es": {
+    "message": "الإسبانية"
+  },
+  "langName_de": {
+    "message": "الألمانية"
+  },
+  "langName_it": {
+    "message": "الإيطالية"
+  },
+  "langName_tr": {
+    "message": "التركية"
+  },
+  "langName_zh_CN": {
+    "message": "الصينية المبسطة"
+  },
+  "langName_ja": {
+    "message": "اليابانية"
+  },
+  "langName_ko": {
+    "message": "الكورية"
+  },
+  "langName_ru": {
+    "message": "الروسية"
+  },
+  "langName_pt": {
+    "message": "البرتغالية"
+  },
+  "langName_nl": {
+    "message": "الهولندية"
+  },
+  "langName_hi": {
+    "message": "الهندية"
+  },
+  "langName_id": {
+    "message": "الإندونيسية"
+  },
+  "btnHideQuickTitle": {
+    "message": "إخفاء الأيقونة العائمة"
+  },
+  "btnShowFloatingWidget": {
+    "message": "إظهار الأيقونة العائمة"
+  },
+  "ctxPageToggleWidget": {
+    "message": "✨ إظهار / إخفاء الأيقونة العائمة"
+  }
+}

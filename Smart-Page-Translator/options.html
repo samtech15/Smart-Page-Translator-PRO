@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="optionsTitle">Settings — Smart Page Translator PRO</title>
+    <link rel="stylesheet" href="pro-pages.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="top-nav">
+        <div class="brand-lockup">
+          <img src="icons/icon128.png" alt="Smart Page Translator PRO" />
+          <div>
+            <h1>Smart Page Translator PRO</h1>
+            <p data-i18n="optionsSubtitle">Complete Settings &amp; Personalization</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="options.html" class="active" data-i18n="navSettings">Settings</a>
+          <a href="about.html" data-i18n="navAbout">Extension &amp; Developer Info</a>
+          <a href="welcome.html" data-i18n="navWelcome">Welcome Guide</a>
+        </nav>
+      </header>
+
+      <section class="card">
+        <h2 data-i18n="secPersonalTitle">Personal Translation Preferences</h2>
+        <div class="grid-2">
+          <div class="field">
+            <label for="opt-interface-lang" data-i18n="interfaceLanguageLabel">Interface Language</label>
+            <select id="opt-interface-lang" class="select"></select>
+          </div>
+          <div class="field">
+            <label for="opt-target-lang" data-i18n="optDefaultTargetLang">Preferred Default Language</label>
+            <select id="opt-target-lang" class="select"></select>
+          </div>
+          <div class="field">
+            <label for="opt-style" data-i18n="optStyleLabel">Translation Style</label>
+            <select id="opt-style" class="select">
+              <option value="natural" data-i18n="styleNaturalOpt">Natural (Balanced)</option>
+              <option value="formal" data-i18n="styleFormalOpt">Formal (Professional)</option>
+              <option value="simple" data-i18n="styleSimpleOpt">Simple (Easy to read)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="opt-mode" data-i18n="optModeLabel">Default Display Mode</label>
+            <select id="opt-mode" class="select">
+              <option value="replace" data-i18n="modeReplaceOpt">Translated Text (Replace)</option>
+              <option value="bilingual" data-i18n="modeBilingualOpt">Bilingual View (Original + Translation)</option>
+              <option value="original" data-i18n="modeOriginalOpt">Show Original Text</option>
+              <option value="overlay" data-i18n="modeOverlayOpt">Floating Overlay</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="opt-size" data-i18n="optSizeLabel">Floating Icon Size</label>
+            <select id="opt-size" class="select">
+              <option value="sm" data-i18n="sizeSm">Small</option>
+              <option value="md" data-i18n="sizeMd">Medium</option>
+              <option value="lg" data-i18n="sizeLg">Large</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="check-line">
+          <span data-i18n="optShowOriginalFull">Show original text alongside translation in selection popup &amp; right-click menu</span>
+          <input type="checkbox" id="opt-show-original" />
+        </label>
+        <label class="check-line">
+          <span data-i18n="optAutoTranslateFull">Enable automatic translation when visiting foreign websites</span>
+          <input type="checkbox" id="opt-auto-translate" />
+        </label>
+        <label class="check-line">
+          <span data-i18n="optAutoRestoreFull">Automatically restore last translation session when revisiting a page</span>
+          <input type="checkbox" id="opt-auto-restore" />
+        </label>
+        <label class="check-line">
+          <span data-i18n="optHoverFull">Translate paragraphs on mouse hover</span>
+          <input type="checkbox" id="opt-hover" />
+        </label>
+        <label class="check-line">
+          <span data-i18n="optUiControlsFull">Translate menus, buttons &amp; tables</span>
+          <input type="checkbox" id="opt-ui-controls" />
+        </label>
+        <label class="check-line">
+          <span data-i18n="optShowWidgetFull">Show floating icon on web pages</span>
+          <input type="checkbox" id="opt-show-widget" />
+        </label>
+      </section>
+
+      <section class="card">
+        <h2 data-i18n="secOcrTitle">Optional Translation &amp; OCR Providers</h2>
+        <div class="grid-2">
+          <div class="field">
+            <label for="opt-ocr-endpoint" data-i18n="optOcrEndpoint">Custom OCR Endpoint URL (Optional)</label>
+            <input type="url" id="opt-ocr-endpoint" class="input" dir="ltr" placeholder="https://api.ocr.space/parse/image" />
+          </div>
+          <div class="field">
+            <label for="opt-ocr-key" data-i18n="optOcrKey">OCR API Key (Optional)</label>
+            <input type="password" id="opt-ocr-key" class="input" dir="ltr" data-i18n-placeholder="optOcrKeyPlaceholder" placeholder="API Key (optional)" />
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="opt-save" class="btn-primary" data-i18n="btnSaveSettings">Save Settings</button>
+          <button type="button" id="opt-clear-cache" class="btn-danger" data-i18n="btnClearCache">Clear Cache &amp; Sessions</button>
+          <button type="button" id="opt-reset" class="btn-secondary" data-i18n="restoreDefaults">Reset Defaults</button>
+        </div>
+        <div id="opt-status" class="status-toast" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <h2 data-i18n="secSitesTitle">Per-Site Settings</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="thSite">Site</th>
+                <th data-i18n="thLang">Language</th>
+                <th data-i18n="thMode">Mode</th>
+                <th data-i18n="thStyle">Style</th>
+                <th data-i18n="thAction">Action</th>
+              </tr>
+            </thead>
+            <tbody id="sites-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>About Developer — <span data-i18n="developerLabel">Developer</span></h2>
+        <div class="about-hero">
+          <img src="icons/icon128.png" alt="Smart Page Translator PRO" />
+          <strong>Smart Page Translator PRO · v3.0.0</strong>
+          <span class="dev-signature" dir="ltr">✦ 𝑺𝒂𝒎𝑨𝑩𝑫𝑬𝑵𝑵𝑶𝑼𝑹 ✦</span>
+          <p data-i18n="aboutDesc">Smart translation experience for every webpage.</p>
+          <p class="crafted-text" data-i18n="aboutDesignedBy">Designed &amp; Developed by SamABDENNOUR.</p>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span class="dev-signature" dir="ltr">✦ 𝑺𝒂𝒎𝑨𝑩𝑫𝑬𝑵𝑵𝑶𝑼𝑹 ✦</span>
+        <span class="crafted-text" data-i18n="craftedWithPassion">Crafted with Passion by SamABDENNOUR</span>
+      </footer>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="i18n.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,749 @@
+{
+  "extDescription": {
+    "message": "Smart translation experience for every webpage — floating widget, right-click menu, 4 display modes, OCR, and per-site settings."
+  },
+  "actionTitle": {
+    "message": "Smart Page Translator PRO — Settings"
+  },
+  "brandTagline": {
+    "message": "Instant smart translation for Chrome & Brave"
+  },
+  "versionLabel": {
+    "message": "Version 3.0.0 · Manifest V3"
+  },
+  "proVersionShort": {
+    "message": "PRO v3.0"
+  },
+  "interfaceLanguageLabel": {
+    "message": "Interface Language"
+  },
+  "interfaceLanguageDesc": {
+    "message": "Auto-detect from browser or select manually"
+  },
+  "interfaceLangAuto": {
+    "message": "Automatic (Browser Language)"
+  },
+  "interfaceLanguageUpdated": {
+    "message": "Interface language updated"
+  },
+  "toggleExtTitle": {
+    "message": "Enable or disable extension"
+  },
+  "tabsAriaLabel": {
+    "message": "Popup sections"
+  },
+  "tabControls": {
+    "message": "Controls & Settings"
+  },
+  "tabAbout": {
+    "message": "About Developer"
+  },
+  "restrictedBanner": {
+    "message": "This browser page is protected (settings, extensions, or store), so translation tools cannot be injected here."
+  },
+  "restrictedHost": {
+    "message": "Protected browser page"
+  },
+  "siteScopeTitle": {
+    "message": "Customization scope"
+  },
+  "siteScopeGlobal": {
+    "message": "Global (All sites)"
+  },
+  "siteScopeOnly": {
+    "message": "This site only"
+  },
+  "siteOverrideEnabled": {
+    "message": "Per-site customization enabled for $1"
+  },
+  "siteOverrideDisabled": {
+    "message": "Switched back to global settings"
+  },
+  "targetLangLabel": {
+    "message": "Target Language"
+  },
+  "sourceLabelPrefix": {
+    "message": "Source:"
+  },
+  "autoDetect": {
+    "message": "Auto-detect"
+  },
+  "autoDetectWithLang": {
+    "message": "Auto-detect ($1)"
+  },
+  "styleLabel": {
+    "message": "Personal Translation Style"
+  },
+  "styleNatural": {
+    "message": "Natural"
+  },
+  "styleFormal": {
+    "message": "Formal"
+  },
+  "styleSimple": {
+    "message": "Simple"
+  },
+  "styleNaturalOpt": {
+    "message": "Natural (Balanced)"
+  },
+  "styleFormalOpt": {
+    "message": "Formal (Professional)"
+  },
+  "styleSimpleOpt": {
+    "message": "Simple (Easy to read)"
+  },
+  "modeLabel": {
+    "message": "Display Mode"
+  },
+  "modeOriginal": {
+    "message": "Original"
+  },
+  "modeReplace": {
+    "message": "Translated"
+  },
+  "modeBilingual": {
+    "message": "Bilingual"
+  },
+  "modeOverlay": {
+    "message": "Overlay"
+  },
+  "modeOriginalOpt": {
+    "message": "Show Original Text"
+  },
+  "modeReplaceOpt": {
+    "message": "Translated Text (Replace)"
+  },
+  "modeBilingualOpt": {
+    "message": "Bilingual View (Original + Translation)"
+  },
+  "modeOverlayOpt": {
+    "message": "Floating Overlay"
+  },
+  "widgetAppearanceLabel": {
+    "message": "Floating Icon Size & Opacity"
+  },
+  "sizeSm": {
+    "message": "Small"
+  },
+  "sizeMd": {
+    "message": "Medium"
+  },
+  "sizeLg": {
+    "message": "Large"
+  },
+  "opacityTitle": {
+    "message": "Icon opacity"
+  },
+  "showWidgetTitle": {
+    "message": "Show Floating Icon"
+  },
+  "showWidgetDesc": {
+    "message": "Restore it if hidden from the page"
+  },
+  "showOriginalTitle": {
+    "message": "Show Original Text with Translation"
+  },
+  "showOriginalDesc": {
+    "message": "Inside selection popup & context menu"
+  },
+  "autoRestoreTitle": {
+    "message": "Auto-Restore Last Session"
+  },
+  "autoRestoreDesc": {
+    "message": "Restore saved translations on revisit"
+  },
+  "autoTranslateTitle": {
+    "message": "Auto-Translate"
+  },
+  "autoTranslateDesc": {
+    "message": "Automatically translate foreign pages on open"
+  },
+  "hoverTranslateTitle": {
+    "message": "Translate on Hover"
+  },
+  "hoverTranslateDesc": {
+    "message": "Show quick translation when hovering paragraphs"
+  },
+  "uiControlsTitle": {
+    "message": "Translate Menus & Buttons"
+  },
+  "uiControlsDesc": {
+    "message": "Include menus, tables, and interactive buttons"
+  },
+  "translateNow": {
+    "message": "Translate Current Page"
+  },
+  "restoreSession": {
+    "message": "Restore Session"
+  },
+  "advancedSettings": {
+    "message": "Advanced Settings"
+  },
+  "storageStats": {
+    "message": "Cache: $1 texts · $2 sessions"
+  },
+  "restoreDefaults": {
+    "message": "Reset Defaults"
+  },
+  "openAboutPage": {
+    "message": "About Page"
+  },
+  "openWelcomePage": {
+    "message": "Welcome Guide"
+  },
+  "developerLabel": {
+    "message": "Developer"
+  },
+  "aboutDesc": {
+    "message": "Smart translation experience for every webpage."
+  },
+  "aboutDesignedBy": {
+    "message": "Designed & Developed by SamABDENNOUR."
+  },
+  "craftedWithPassion": {
+    "message": "Crafted with Passion by SamABDENNOUR"
+  },
+  "fabTitle": {
+    "message": "Open or close Smart Page Translator PRO (Drag to move)"
+  },
+  "fabLabel": {
+    "message": "Translate"
+  },
+  "panelAriaLabel": {
+    "message": "Professional Translation Menu"
+  },
+  "btnMiniTitle": {
+    "message": "Minimize or expand icon"
+  },
+  "btnCloseTitle": {
+    "message": "Close window"
+  },
+  "readyToTranslate": {
+    "message": "Ready to translate"
+  },
+  "btnTranslateFull": {
+    "message": "Translate Full Page"
+  },
+  "btnStopTranslate": {
+    "message": "Stop Translation"
+  },
+  "btnToggleShowTrans": {
+    "message": "Show Saved Translation"
+  },
+  "btnToggleShowOrig": {
+    "message": "Show Original Text (Toggle)"
+  },
+  "btnToggleDefault": {
+    "message": "Toggle: Original / Translation"
+  },
+  "btnResumeMidway": {
+    "message": "Resume Translation"
+  },
+  "btnRestoreLastSession": {
+    "message": "Restore Last Translation Session"
+  },
+  "btnSelection": {
+    "message": "Translate Selection"
+  },
+  "btnImages": {
+    "message": "Translate Images (OCR)"
+  },
+  "btnRestorePage": {
+    "message": "Restore Original Page"
+  },
+  "btnSettingsPage": {
+    "message": "Settings Page"
+  },
+  "chkSiteOverride": {
+    "message": "Save settings for this site only"
+  },
+  "chkHoverTranslate": {
+    "message": "Translate text on mouse hover"
+  },
+  "chkUiControls": {
+    "message": "Translate menus, buttons & tables"
+  },
+  "lblIconOpacity": {
+    "message": "Icon Opacity"
+  },
+  "btnHidePerm": {
+    "message": "Hide icon permanently (restore from toolbar)"
+  },
+  "btnAboutTitle": {
+    "message": "About Developer SamABDENNOUR"
+  },
+  "statusEnabled": {
+    "message": "Extension enabled"
+  },
+  "statusDisabled": {
+    "message": "Extension disabled"
+  },
+  "statusLangSaved": {
+    "message": "Preferred language saved"
+  },
+  "statusStyleNatural": {
+    "message": "Style: Natural"
+  },
+  "statusStyleFormal": {
+    "message": "Style: Formal"
+  },
+  "statusStyleSimple": {
+    "message": "Style: Simple"
+  },
+  "statusModeOriginal": {
+    "message": "Showing original text (translation preserved)"
+  },
+  "statusModeReplace": {
+    "message": "Display mode: Translated"
+  },
+  "statusModeBilingual": {
+    "message": "Bilingual View: Original + Translation"
+  },
+  "statusModeOverlay": {
+    "message": "Display mode: Floating Overlay"
+  },
+  "statusSizeSm": {
+    "message": "Icon size: Small"
+  },
+  "statusSizeMd": {
+    "message": "Icon size: Medium"
+  },
+  "statusSizeLg": {
+    "message": "Icon size: Large"
+  },
+  "statusWidgetShown": {
+    "message": "Floating icon shown"
+  },
+  "statusWidgetHidden": {
+    "message": "Floating icon hidden"
+  },
+  "statusPrefSaved": {
+    "message": "Display preference saved"
+  },
+  "statusAutoRestoreUpdated": {
+    "message": "Session auto-restore updated"
+  },
+  "statusAutoTranslateUpdated": {
+    "message": "Auto-translate updated"
+  },
+  "statusHoverUpdated": {
+    "message": "Hover translate updated"
+  },
+  "statusUiControlsUpdated": {
+    "message": "Menu & button translation updated"
+  },
+  "statusPageTranslateStarted": {
+    "message": "Started translating the page"
+  },
+  "statusPageProtected": {
+    "message": "Cannot translate on this protected page"
+  },
+  "statusRestoreSent": {
+    "message": "Session restore command sent"
+  },
+  "statusTabUnreachable": {
+    "message": "Could not reach the current page"
+  },
+  "statusDefaultsRestored": {
+    "message": "Default settings restored"
+  },
+  "statusExtDisabledInSettings": {
+    "message": "Extension is currently disabled in settings"
+  },
+  "statusScanningPage": {
+    "message": "Scanning page texts..."
+  },
+  "statusResumingTranslation": {
+    "message": "Resuming translation..."
+  },
+  "statusTranslatingProgress": {
+    "message": "Translating... ($1 of $2)"
+  },
+  "statusTranslationComplete": {
+    "message": "Page translation complete"
+  },
+  "statusNoNewTexts": {
+    "message": "No new texts to translate"
+  },
+  "statusAllTextsTranslated": {
+    "message": "All texts translated successfully"
+  },
+  "statusNoEligibleTexts": {
+    "message": "No translatable texts found"
+  },
+  "statusTempErrorRetry": {
+    "message": "Translation temporarily unavailable, try resuming"
+  },
+  "statusPausedMidway": {
+    "message": "Translation paused — you can resume anytime"
+  },
+  "statusTranslationStopped": {
+    "message": "Translation stopped"
+  },
+  "statusOriginalRestored": {
+    "message": "Original page restored"
+  },
+  "statusSessionRestored": {
+    "message": "Session restored ($1 texts)"
+  },
+  "statusSelectTextFirst": {
+    "message": "Highlight any text on the page first to translate it"
+  },
+  "statusTranslating": {
+    "message": "Translating..."
+  },
+  "statusSelectionDone": {
+    "message": "Selected text translated"
+  },
+  "statusSelectionError": {
+    "message": "Failed to translate selected text"
+  },
+  "statusConnectionError": {
+    "message": "Unable to reach translation service. Check your connection and try again."
+  },
+  "statusLongTextError": {
+    "message": "Failed to translate long text"
+  },
+  "statusImgScanning": {
+    "message": "Scanning images & extracting text (OCR)..."
+  },
+  "statusImgProgress": {
+    "message": "Scanning images ($1 of $2)"
+  },
+  "statusImgNone": {
+    "message": "No eligible images found on this page"
+  },
+  "statusImgDoneCount": {
+    "message": "Translated $1 of $2 images"
+  },
+  "statusImgReadyClick": {
+    "message": "Prepared $1 images — click any image to extract and translate text"
+  },
+  "statusImgError": {
+    "message": "Could not process images"
+  },
+  "statusEngineNoResponse": {
+    "message": "Background translation engine did not respond"
+  },
+  "overlayCardTitle": {
+    "message": "Instant Translation ($1)"
+  },
+  "popoverTitle": {
+    "message": "Selected Text Translation"
+  },
+  "popoverTitleError": {
+    "message": "Translation Failed"
+  },
+  "popoverTargetLangAria": {
+    "message": "Change target language"
+  },
+  "closeLabel": {
+    "message": "Close"
+  },
+  "copyTranslation": {
+    "message": "Copy Translation"
+  },
+  "copyOriginal": {
+    "message": "Copy Original"
+  },
+  "copiedDone": {
+    "message": "Copied"
+  },
+  "listenBtn": {
+    "message": "🔊 Listen"
+  },
+  "replaceBtn": {
+    "message": "Replace"
+  },
+  "ocrModalTitle": {
+    "message": "Image Text Translation (OCR)"
+  },
+  "ocrExtractedLabel": {
+    "message": "Extracted text from image:"
+  },
+  "ocrTextareaPlaceholder": {
+    "message": "Enter or edit text shown in the image to translate..."
+  },
+  "ocrTranslationLabel": {
+    "message": "Translation ($1):"
+  },
+  "ocrNotTranslatedYet": {
+    "message": "Not translated yet."
+  },
+  "ocrHintManual": {
+    "message": "Note: Your browser does not enable native TextDetector and no custom OCR URL is set; you can paste image text here or configure OCR in Settings."
+  },
+  "ocrHintEngine": {
+    "message": "Engine used: $1"
+  },
+  "ocrEngineBrowser": {
+    "message": "Browser Native OCR"
+  },
+  "ocrEngineCustom": {
+    "message": "Custom OCR Provider"
+  },
+  "ocrBtnApply": {
+    "message": "Translate & Pin on Image"
+  },
+  "ocrBtnHide": {
+    "message": "Hide Caption"
+  },
+  "ocrClickBadge": {
+    "message": "Click to translate image text (OCR)"
+  },
+  "ctxSelPreferred": {
+    "message": "🌐 Translate selected text ($1)"
+  },
+  "ctxSelAr": {
+    "message": "🇸🇦 Translate to Arabic"
+  },
+  "ctxSelEn": {
+    "message": "🇬🇧 Translate to English"
+  },
+  "ctxSelFr": {
+    "message": "🇫🇷 Translate to French"
+  },
+  "ctxSelEs": {
+    "message": "🇪🇸 Translate to Spanish"
+  },
+  "ctxSelChooseLang": {
+    "message": "⚙️ Choose translation language"
+  },
+  "ctxPagePreferred": {
+    "message": "🌐 Translate full page ($1)"
+  },
+  "ctxPageAr": {
+    "message": "🇸🇦 Translate page to Arabic"
+  },
+  "ctxPageEn": {
+    "message": "🇬🇧 Translate page to English"
+  },
+  "ctxPageChooseLang": {
+    "message": "⚙️ Choose another language"
+  },
+  "ctxPageRestore": {
+    "message": "↩️ Restore original text"
+  },
+  "optionsTitle": {
+    "message": "Settings — Smart Page Translator PRO"
+  },
+  "optionsSubtitle": {
+    "message": "Complete Settings & Personalization"
+  },
+  "navSettings": {
+    "message": "Settings"
+  },
+  "navAbout": {
+    "message": "Extension & Developer Info"
+  },
+  "navWelcome": {
+    "message": "Welcome Guide"
+  },
+  "secPersonalTitle": {
+    "message": "Personal Translation Preferences"
+  },
+  "optDefaultTargetLang": {
+    "message": "Preferred Default Language"
+  },
+  "optStyleLabel": {
+    "message": "Translation Style"
+  },
+  "optModeLabel": {
+    "message": "Default Display Mode"
+  },
+  "optSizeLabel": {
+    "message": "Floating Icon Size"
+  },
+  "optShowOriginalFull": {
+    "message": "Show original text alongside translation in selection popup & right-click menu"
+  },
+  "optAutoTranslateFull": {
+    "message": "Enable automatic translation when visiting foreign websites"
+  },
+  "optAutoRestoreFull": {
+    "message": "Automatically restore last translation session when revisiting a page"
+  },
+  "optHoverFull": {
+    "message": "Translate paragraphs on mouse hover"
+  },
+  "optUiControlsFull": {
+    "message": "Translate menus, buttons & tables"
+  },
+  "optShowWidgetFull": {
+    "message": "Show floating icon on web pages"
+  },
+  "secOcrTitle": {
+    "message": "Optional Translation & OCR Providers"
+  },
+  "optOcrEndpoint": {
+    "message": "Custom OCR Endpoint URL (Optional)"
+  },
+  "optOcrKey": {
+    "message": "OCR API Key (Optional)"
+  },
+  "optOcrKeyPlaceholder": {
+    "message": "API Key (optional)"
+  },
+  "btnSaveSettings": {
+    "message": "Save Settings"
+  },
+  "btnClearCache": {
+    "message": "Clear Cache & Sessions"
+  },
+  "secSitesTitle": {
+    "message": "Per-Site Settings"
+  },
+  "thSite": {
+    "message": "Site"
+  },
+  "thLang": {
+    "message": "Language"
+  },
+  "thMode": {
+    "message": "Mode"
+  },
+  "thStyle": {
+    "message": "Style"
+  },
+  "thAction": {
+    "message": "Action"
+  },
+  "btnDelete": {
+    "message": "Delete"
+  },
+  "noSiteOverrides": {
+    "message": "No custom sites yet — customize per-site rules from the popup or floating widget."
+  },
+  "siteOverrideDeleted": {
+    "message": "Deleted custom settings for $1"
+  },
+  "settingsSavedSuccess": {
+    "message": "All settings saved and context menu updated"
+  },
+  "cacheClearedMsg": {
+    "message": "Cache and page sessions cleared"
+  },
+  "aboutTitle": {
+    "message": "About Developer — Smart Page Translator PRO"
+  },
+  "aboutSubtitle": {
+    "message": "Extension Information & Developer Identity"
+  },
+  "btnOpenSettingsPage": {
+    "message": "Open Settings Page"
+  },
+  "btnQuickStart": {
+    "message": "Quick Start Guide"
+  },
+  "aboutFeaturesTitle": {
+    "message": "Key Included Features"
+  },
+  "feat1Title": {
+    "message": "1. Right-Click Translation"
+  },
+  "feat1Desc": {
+    "message": "Translate selected text or the full page via Context Menu with copy and speech playback."
+  },
+  "feat2Title": {
+    "message": "2. Smart Floating Icon"
+  },
+  "feat2Desc": {
+    "message": "Drag anywhere, minimize, resize, adjust opacity, hide permanently, or restore from the toolbar."
+  },
+  "feat3Title": {
+    "message": "3. Display Modes + Image OCR"
+  },
+  "feat3Desc": {
+    "message": "Switch between Original, Translated, Bilingual, and Overlay views, plus extract text from images."
+  },
+  "feat4Title": {
+    "message": "4. Session Persistence & Per-Site Rules"
+  },
+  "feat4Desc": {
+    "message": "Auto-save sessions, resume mid-page translations, and customize language & style per site."
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Smart Page Translator PRO"
+  },
+  "welcomeSubtitle": {
+    "message": "First-Time Welcome"
+  },
+  "welcomeHeadline": {
+    "message": "Welcome to Smart Page Translator PRO"
+  },
+  "welcomeBody": {
+    "message": "The extension is installed and ready on your browser. You can now translate any webpage completely, or highlight text and right-click for instant translation and audio playback."
+  },
+  "welcomeCtaSettings": {
+    "message": "Customize Your Settings Now"
+  },
+  "welcomeQuickTipsTitle": {
+    "message": "Quick Translation Methods"
+  },
+  "tip1Title": {
+    "message": "1. Right-Click Context Menu"
+  },
+  "tip1Desc": {
+    "message": "Select any word or paragraph and right-click to translate or listen immediately, or right-click anywhere to translate the full page."
+  },
+  "tip2Title": {
+    "message": "2. Smart Floating Icon"
+  },
+  "tip2Desc": {
+    "message": "Appears at the bottom-right corner; drag it anywhere, switch between Original, Translated, Bilingual & Overlay, and resume anytime."
+  },
+  "langName_ar": {
+    "message": "Arabic"
+  },
+  "langName_en": {
+    "message": "English"
+  },
+  "langName_fr": {
+    "message": "French"
+  },
+  "langName_es": {
+    "message": "Spanish"
+  },
+  "langName_de": {
+    "message": "German"
+  },
+  "langName_it": {
+    "message": "Italian"
+  },
+  "langName_tr": {
+    "message": "Turkish"
+  },
+  "langName_zh_CN": {
+    "message": "Chinese (Simplified)"
+  },
+  "langName_ja": {
+    "message": "Japanese"
+  },
+  "langName_ko": {
+    "message": "Korean"
+  },
+  "langName_ru": {
+    "message": "Russian"
+  },
+  "langName_pt": {
+    "message": "Portuguese"
+  },
+  "langName_nl": {
+    "message": "Dutch"
+  },
+  "langName_hi": {
+    "message": "Hindi"
+  },
+  "langName_id": {
+    "message": "Indonesian"
+  },
+  "btnHideQuickTitle": {
+    "message": "Hide floating icon"
+  },
+  "btnShowFloatingWidget": {
+    "message": "Show Floating Icon"
+  },
+  "ctxPageToggleWidget": {
+    "message": "✨ Show / Hide floating icon"
+  }
+}

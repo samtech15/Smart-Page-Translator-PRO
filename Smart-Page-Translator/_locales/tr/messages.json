@@ -1,0 +1,749 @@
+{
+  "extDescription": {
+    "message": "Her web sayfası için akıllı çeviri deneyimi — yüzen simge, sağ tık menüsü, 4 görünüm modu, OCR ve site bazlı ayarlar."
+  },
+  "actionTitle": {
+    "message": "Smart Page Translator PRO — Ayarlar"
+  },
+  "brandTagline": {
+    "message": "Chrome ve Brave için akıllı anlık çeviri"
+  },
+  "versionLabel": {
+    "message": "Sürüm 3.0.0 · Manifest V3"
+  },
+  "proVersionShort": {
+    "message": "PRO v3.0"
+  },
+  "interfaceLanguageLabel": {
+    "message": "Arayüz Dili"
+  },
+  "interfaceLanguageDesc": {
+    "message": "Tarayıcıdan otomatik algıla veya elle seç"
+  },
+  "interfaceLangAuto": {
+    "message": "Otomatik (Tarayıcı Dili)"
+  },
+  "interfaceLanguageUpdated": {
+    "message": "Arayüz dili güncellendi"
+  },
+  "toggleExtTitle": {
+    "message": "Uzantıyı etkinleştir veya devre dışı bırak"
+  },
+  "tabsAriaLabel": {
+    "message": "Açılır pencere sekmeleri"
+  },
+  "tabControls": {
+    "message": "Kontroller ve Ayarlar"
+  },
+  "tabAbout": {
+    "message": "Geliştirici Hakkında"
+  },
+  "restrictedBanner": {
+    "message": "Bu tarayıcı sayfası korumalıdır (ayarlar, uzantılar veya mağaza); çeviri araçları buraya yerleştirilemez."
+  },
+  "restrictedHost": {
+    "message": "Korumalı tarayıcı sayfası"
+  },
+  "siteScopeTitle": {
+    "message": "Özelleştirme kapsamı"
+  },
+  "siteScopeGlobal": {
+    "message": "Genel (Tüm siteler)"
+  },
+  "siteScopeOnly": {
+    "message": "Yalnızca bu site"
+  },
+  "siteOverrideEnabled": {
+    "message": "$1 için site bazlı ayar etkinleştirildi"
+  },
+  "siteOverrideDisabled": {
+    "message": "Genel ayarlara geri dönüldü"
+  },
+  "targetLangLabel": {
+    "message": "Hedef Dil"
+  },
+  "sourceLabelPrefix": {
+    "message": "Kaynak:"
+  },
+  "autoDetect": {
+    "message": "Otomatik algıla"
+  },
+  "autoDetectWithLang": {
+    "message": "Otomatik ($1)"
+  },
+  "styleLabel": {
+    "message": "Çeviri Stili"
+  },
+  "styleNatural": {
+    "message": "Doğal"
+  },
+  "styleFormal": {
+    "message": "Resmi"
+  },
+  "styleSimple": {
+    "message": "Basit"
+  },
+  "styleNaturalOpt": {
+    "message": "Doğal (Dengeli)"
+  },
+  "styleFormalOpt": {
+    "message": "Resmi (Profesyonel)"
+  },
+  "styleSimpleOpt": {
+    "message": "Basit (Kolay okunur)"
+  },
+  "modeLabel": {
+    "message": "Görünüm Modu"
+  },
+  "modeOriginal": {
+    "message": "Orijinal"
+  },
+  "modeReplace": {
+    "message": "Çeviri"
+  },
+  "modeBilingual": {
+    "message": "İki Dilli"
+  },
+  "modeOverlay": {
+    "message": "Katman"
+  },
+  "modeOriginalOpt": {
+    "message": "Orijinal Metni Göster"
+  },
+  "modeReplaceOpt": {
+    "message": "Çevrilmiş Metin (Değiştir)"
+  },
+  "modeBilingualOpt": {
+    "message": "İki Dilli Görünüm (Orijinal + Çeviri)"
+  },
+  "modeOverlayOpt": {
+    "message": "Yüzen Katman (Overlay)"
+  },
+  "widgetAppearanceLabel": {
+    "message": "Yüzen Simge Boyutu ve Saydamlığı"
+  },
+  "sizeSm": {
+    "message": "Küçük"
+  },
+  "sizeMd": {
+    "message": "Orta"
+  },
+  "sizeLg": {
+    "message": "Büyük"
+  },
+  "opacityTitle": {
+    "message": "Simge saydamlığı"
+  },
+  "showWidgetTitle": {
+    "message": "Yüzen Simgeyi Göster"
+  },
+  "showWidgetDesc": {
+    "message": "Sayfadan gizlendiyse geri getir"
+  },
+  "showOriginalTitle": {
+    "message": "Çeviriyle Birlikte Orijinali Göster"
+  },
+  "showOriginalDesc": {
+    "message": "Seçim penceresinde ve sağ tık menüsünde"
+  },
+  "autoRestoreTitle": {
+    "message": "Son Oturumu Otomatik Geri Yükle"
+  },
+  "autoRestoreDesc": {
+    "message": "Sayfaya dönüldüğünde kayıtlı çevirileri yükle"
+  },
+  "autoTranslateTitle": {
+    "message": "Otomatik Çeviri"
+  },
+  "autoTranslateDesc": {
+    "message": "Yabancı sayfaları açılışta otomatik çevir"
+  },
+  "hoverTranslateTitle": {
+    "message": "Üzerine Gelince Çevir"
+  },
+  "hoverTranslateDesc": {
+    "message": "Paragrafların üzerine gelince hızlı çeviri göster"
+  },
+  "uiControlsTitle": {
+    "message": "Menüleri ve Düğmeleri Çevir"
+  },
+  "uiControlsDesc": {
+    "message": "Menüleri, tabloları ve etkileşimli düğmeleri dahil et"
+  },
+  "translateNow": {
+    "message": "Bu Sayfayı Çevir"
+  },
+  "restoreSession": {
+    "message": "Oturumu Geri Yükle"
+  },
+  "advancedSettings": {
+    "message": "Gelişmiş Ayarlar"
+  },
+  "storageStats": {
+    "message": "Önbellek: $1 metin · $2 oturum"
+  },
+  "restoreDefaults": {
+    "message": "Varsayılana Sıfırla"
+  },
+  "openAboutPage": {
+    "message": "Hakkında Sayfası"
+  },
+  "openWelcomePage": {
+    "message": "Karşılama Ekranı"
+  },
+  "developerLabel": {
+    "message": "Geliştirici"
+  },
+  "aboutDesc": {
+    "message": "Her web sayfası için akıllı çeviri deneyimi."
+  },
+  "aboutDesignedBy": {
+    "message": "SamABDENNOUR tarafından tasarlandı ve geliştirildi."
+  },
+  "craftedWithPassion": {
+    "message": "Crafted with Passion by SamABDENNOUR"
+  },
+  "fabTitle": {
+    "message": "Smart Page Translator PRO’yu aç/kapat (Taşımak için sürükle)"
+  },
+  "fabLabel": {
+    "message": "Çevir"
+  },
+  "panelAriaLabel": {
+    "message": "Profesyonel Çeviri Menüsü"
+  },
+  "btnMiniTitle": {
+    "message": "Simgeyi küçült veya büyüt"
+  },
+  "btnCloseTitle": {
+    "message": "Pencereyi kapat"
+  },
+  "readyToTranslate": {
+    "message": "Çeviriye hazır"
+  },
+  "btnTranslateFull": {
+    "message": "Tüm Sayfayı Çevir"
+  },
+  "btnStopTranslate": {
+    "message": "Çeviriyi Durdur"
+  },
+  "btnToggleShowTrans": {
+    "message": "Kayıtlı Çeviriyi Göster"
+  },
+  "btnToggleShowOrig": {
+    "message": "Orijinal Metni Göster (Değiştir)"
+  },
+  "btnToggleDefault": {
+    "message": "Değiştir: Orijinal / Çeviri"
+  },
+  "btnResumeMidway": {
+    "message": "Çeviriye Devam Et"
+  },
+  "btnRestoreLastSession": {
+    "message": "Son Çeviri Oturumunu Geri Yükle"
+  },
+  "btnSelection": {
+    "message": "Seçimi Çevir"
+  },
+  "btnImages": {
+    "message": "Görselleri Çevir (OCR)"
+  },
+  "btnRestorePage": {
+    "message": "Orijinal Sayfayı Geri Yükle"
+  },
+  "btnSettingsPage": {
+    "message": "Ayarlar Sayfası"
+  },
+  "chkSiteOverride": {
+    "message": "Ayarları yalnızca bu site için kaydet"
+  },
+  "chkHoverTranslate": {
+    "message": "Fareyle üzerine gelindiğinde çevir"
+  },
+  "chkUiControls": {
+    "message": "Menüleri, düğmeleri ve tabloları çevir"
+  },
+  "lblIconOpacity": {
+    "message": "Simge Saydamlığı"
+  },
+  "btnHidePerm": {
+    "message": "Simgeyi kalıcı gizle (araç çubuğundan aç)"
+  },
+  "btnAboutTitle": {
+    "message": "Geliştirici SamABDENNOUR Hakkında"
+  },
+  "statusEnabled": {
+    "message": "Uzantı etkinleştirildi"
+  },
+  "statusDisabled": {
+    "message": "Uzantı devre dışı"
+  },
+  "statusLangSaved": {
+    "message": "Tercih edilen dil kaydedildi"
+  },
+  "statusStyleNatural": {
+    "message": "Stil: Doğal"
+  },
+  "statusStyleFormal": {
+    "message": "Stil: Resmi"
+  },
+  "statusStyleSimple": {
+    "message": "Stil: Basit"
+  },
+  "statusModeOriginal": {
+    "message": "Orijinal metin gösteriliyor (çeviri korundu)"
+  },
+  "statusModeReplace": {
+    "message": "Görünüm modu: Çeviri"
+  },
+  "statusModeBilingual": {
+    "message": "İki Dilli Görünüm: Orijinal + Çeviri"
+  },
+  "statusModeOverlay": {
+    "message": "Görünüm modu: Yüzen Katman"
+  },
+  "statusSizeSm": {
+    "message": "Boyut: Küçük"
+  },
+  "statusSizeMd": {
+    "message": "Boyut: Orta"
+  },
+  "statusSizeLg": {
+    "message": "Boyut: Büyük"
+  },
+  "statusWidgetShown": {
+    "message": "Yüzen simge gösterildi"
+  },
+  "statusWidgetHidden": {
+    "message": "Yüzen simge gizlendi"
+  },
+  "statusPrefSaved": {
+    "message": "Görünüm tercihi kaydedildi"
+  },
+  "statusAutoRestoreUpdated": {
+    "message": "Oturum geri yükleme güncellendi"
+  },
+  "statusAutoTranslateUpdated": {
+    "message": "Otomatik çeviri güncellendi"
+  },
+  "statusHoverUpdated": {
+    "message": "Üzerine gelince çeviri güncellendi"
+  },
+  "statusUiControlsUpdated": {
+    "message": "Menü çevirisi güncellendi"
+  },
+  "statusPageTranslateStarted": {
+    "message": "Sayfa çevirisi başlatıldı"
+  },
+  "statusPageProtected": {
+    "message": "Bu korumalı sayfada çeviri yapılamaz"
+  },
+  "statusRestoreSent": {
+    "message": "Oturum geri yükleme komutu gönderildi"
+  },
+  "statusTabUnreachable": {
+    "message": "Geçerli sayfaya ulaşılamadı"
+  },
+  "statusDefaultsRestored": {
+    "message": "Varsayılan ayarlar geri yüklendi"
+  },
+  "statusExtDisabledInSettings": {
+    "message": "Uzantı şu anda ayarlarda devre dışı"
+  },
+  "statusScanningPage": {
+    "message": "Sayfa metinleri taranıyor..."
+  },
+  "statusResumingTranslation": {
+    "message": "Çeviriye devam ediliyor..."
+  },
+  "statusTranslatingProgress": {
+    "message": "Çevriliyor... ($1 / $2)"
+  },
+  "statusTranslationComplete": {
+    "message": "Sayfa çevirisi tamamlandı"
+  },
+  "statusNoNewTexts": {
+    "message": "Çevrilecek yeni metin yok"
+  },
+  "statusAllTextsTranslated": {
+    "message": "Tüm metinler başarıyla çevrildi"
+  },
+  "statusNoEligibleTexts": {
+    "message": "Çevrilebilir metin bulunamadı"
+  },
+  "statusTempErrorRetry": {
+    "message": "Çeviri geçici olarak kullanılamıyor"
+  },
+  "statusPausedMidway": {
+    "message": "Çeviri duraklatıldı — devam edebilirsiniz"
+  },
+  "statusTranslationStopped": {
+    "message": "Çeviri durduruldu"
+  },
+  "statusOriginalRestored": {
+    "message": "Orijinal sayfa geri yüklendi"
+  },
+  "statusSessionRestored": {
+    "message": "Oturum geri yüklendi ($1 metin)"
+  },
+  "statusSelectTextFirst": {
+    "message": "Önce sayfada bir metin seçin"
+  },
+  "statusTranslating": {
+    "message": "Çevriliyor..."
+  },
+  "statusSelectionDone": {
+    "message": "Seçilen metin çevrildi"
+  },
+  "statusSelectionError": {
+    "message": "Seçilen metin çevrilemedi"
+  },
+  "statusConnectionError": {
+    "message": "Çeviri hizmetine ulaşılamıyor. Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "statusLongTextError": {
+    "message": "Uzun metin çevrilemedi"
+  },
+  "statusImgScanning": {
+    "message": "Görseller taranıyor ve metin çıkarılıyor (OCR)..."
+  },
+  "statusImgProgress": {
+    "message": "Görseller taranıyor ($1 / $2)"
+  },
+  "statusImgNone": {
+    "message": "Bu sayfada uygun görsel bulunamadı"
+  },
+  "statusImgDoneCount": {
+    "message": "$2 görselden $1 tanesi çevrildi"
+  },
+  "statusImgReadyClick": {
+    "message": "$1 görsel hazır — metni çevirmek için bir görsele tıklayın"
+  },
+  "statusImgError": {
+    "message": "Görseller işlenemedi"
+  },
+  "statusEngineNoResponse": {
+    "message": "Arka plan çeviri motoru yanıt vermedi"
+  },
+  "overlayCardTitle": {
+    "message": "Anlık Çeviri ($1)"
+  },
+  "popoverTitle": {
+    "message": "Seçilen Metin Çevirisi"
+  },
+  "popoverTitleError": {
+    "message": "Çeviri Başarısız"
+  },
+  "popoverTargetLangAria": {
+    "message": "Hedef dili değiştir"
+  },
+  "closeLabel": {
+    "message": "Kapat"
+  },
+  "copyTranslation": {
+    "message": "Çeviriyi Kopyala"
+  },
+  "copyOriginal": {
+    "message": "Orijinali Kopyala"
+  },
+  "copiedDone": {
+    "message": "Kopyalandı"
+  },
+  "listenBtn": {
+    "message": "🔊 Dinle"
+  },
+  "replaceBtn": {
+    "message": "Değiştir"
+  },
+  "ocrModalTitle": {
+    "message": "Görsel Metin Çevirisi (OCR)"
+  },
+  "ocrExtractedLabel": {
+    "message": "Görselden çıkarılan metin:"
+  },
+  "ocrTextareaPlaceholder": {
+    "message": "Çevirmek için görseldeki metni girin veya düzenleyin..."
+  },
+  "ocrTranslationLabel": {
+    "message": "Çeviri ($1):"
+  },
+  "ocrNotTranslatedYet": {
+    "message": "Henüz çevrilmedi."
+  },
+  "ocrHintManual": {
+    "message": "Not: Tarayıcınızda yerel TextDetector etkin değil; metni buraya yapıştırabilir veya Ayarlar’dan OCR sağlayıcısı ekleyebilirsiniz."
+  },
+  "ocrHintEngine": {
+    "message": "Kullanılan motor: $1"
+  },
+  "ocrEngineBrowser": {
+    "message": "Tarayıcı Yerel OCR"
+  },
+  "ocrEngineCustom": {
+    "message": "Özel OCR Sağlayıcısı"
+  },
+  "ocrBtnApply": {
+    "message": "Çevir ve Görsele Sabitle"
+  },
+  "ocrBtnHide": {
+    "message": "Etiketi Gizle"
+  },
+  "ocrClickBadge": {
+    "message": "Görsel metnini çevirmek için tıklayın (OCR)"
+  },
+  "ctxSelPreferred": {
+    "message": "🌐 Seçili metni çevir ($1)"
+  },
+  "ctxSelAr": {
+    "message": "🇸🇦 Arapçaya çevir"
+  },
+  "ctxSelEn": {
+    "message": "🇬🇧 İngilizceye çevir"
+  },
+  "ctxSelFr": {
+    "message": "🇫🇷 Fransızcaya çevir"
+  },
+  "ctxSelEs": {
+    "message": "🇪🇸 İspanyolcaya çevir"
+  },
+  "ctxSelChooseLang": {
+    "message": "⚙️ Çeviri dilini seç"
+  },
+  "ctxPagePreferred": {
+    "message": "🌐 Tüm sayfayı çevir ($1)"
+  },
+  "ctxPageAr": {
+    "message": "🇸🇦 Sayfayı Arapçaya çevir"
+  },
+  "ctxPageEn": {
+    "message": "🇬🇧 Sayfayı İngilizceye çevir"
+  },
+  "ctxPageChooseLang": {
+    "message": "⚙️ Başka bir dil seç"
+  },
+  "ctxPageRestore": {
+    "message": "↩️ Orijinal metni geri yükle"
+  },
+  "optionsTitle": {
+    "message": "Ayarlar — Smart Page Translator PRO"
+  },
+  "optionsSubtitle": {
+    "message": "Tam Ayarlar ve Kişiselleştirme"
+  },
+  "navSettings": {
+    "message": "Ayarlar"
+  },
+  "navAbout": {
+    "message": "Uzantı ve Geliştirici"
+  },
+  "navWelcome": {
+    "message": "Karşılama"
+  },
+  "secPersonalTitle": {
+    "message": "Kişisel Çeviri Tercihleri"
+  },
+  "optDefaultTargetLang": {
+    "message": "Tercih Edilen Varsayılan Dil"
+  },
+  "optStyleLabel": {
+    "message": "Çeviri Stili"
+  },
+  "optModeLabel": {
+    "message": "Varsayılan Görünüm Modu"
+  },
+  "optSizeLabel": {
+    "message": "Yüzen Simge Boyutu"
+  },
+  "optShowOriginalFull": {
+    "message": "Seçim penceresinde ve sağ tık menüsünde çeviriyle birlikte orijinal metni göster"
+  },
+  "optAutoTranslateFull": {
+    "message": "Yabancı siteleri ziyaret ederken otomatik çeviriyi etkinleştir"
+  },
+  "optAutoRestoreFull": {
+    "message": "Sayfaya dönüldüğünde son çeviri oturumunu otomatik geri yükle"
+  },
+  "optHoverFull": {
+    "message": "Paragrafların üzerine fareyle gelince çevir"
+  },
+  "optUiControlsFull": {
+    "message": "Menüleri, düğmeleri ve tabloları çevir"
+  },
+  "optShowWidgetFull": {
+    "message": "Web sayfalarında yüzen simgeyi göster"
+  },
+  "secOcrTitle": {
+    "message": "İsteğe Bağlı Çeviri ve OCR Sağlayıcıları"
+  },
+  "optOcrEndpoint": {
+    "message": "Özel OCR Uç Noktası URL’si (İsteğe Bağlı)"
+  },
+  "optOcrKey": {
+    "message": "OCR API Anahtarı (İsteğe Bağlı)"
+  },
+  "optOcrKeyPlaceholder": {
+    "message": "API Anahtarı (varsa)"
+  },
+  "btnSaveSettings": {
+    "message": "Ayarları Kaydet"
+  },
+  "btnClearCache": {
+    "message": "Önbelleği ve Oturumları Temizle"
+  },
+  "secSitesTitle": {
+    "message": "Site Bazlı Ayarlar"
+  },
+  "thSite": {
+    "message": "Site"
+  },
+  "thLang": {
+    "message": "Dil"
+  },
+  "thMode": {
+    "message": "Mod"
+  },
+  "thStyle": {
+    "message": "Stil"
+  },
+  "thAction": {
+    "message": "İşlem"
+  },
+  "btnDelete": {
+    "message": "Sil"
+  },
+  "noSiteOverrides": {
+    "message": "Henüz özel site yok — açılır pencereden veya yüzen simgeden özelleştirebilirsiniz."
+  },
+  "siteOverrideDeleted": {
+    "message": "$1 özel ayarları silindi"
+  },
+  "settingsSavedSuccess": {
+    "message": "Tüm ayarlar kaydedildi ve sağ tık menüsü güncellendi"
+  },
+  "cacheClearedMsg": {
+    "message": "Önbellek ve sayfa oturumları temizlendi"
+  },
+  "aboutTitle": {
+    "message": "Hakkında — Smart Page Translator PRO"
+  },
+  "aboutSubtitle": {
+    "message": "Uzantı Bilgileri ve Geliştirici Kimliği"
+  },
+  "btnOpenSettingsPage": {
+    "message": "Ayarlar Sayfasını Aç"
+  },
+  "btnQuickStart": {
+    "message": "Hızlı Başlangıç Rehberi"
+  },
+  "aboutFeaturesTitle": {
+    "message": "Temel Özellikler"
+  },
+  "feat1Title": {
+    "message": "1. Sağ Tık Çevirisi"
+  },
+  "feat1Desc": {
+    "message": "Seçili metni veya tüm sayfayı sağ tık menüsüyle kopyalama ve sesli okuma desteğiyle çevirin."
+  },
+  "feat2Title": {
+    "message": "2. Akıllı Yüzen Simge"
+  },
+  "feat2Desc": {
+    "message": "Her yere sürükleyin, küçültün, boyut/saydamlık ayarlayın, gizleyin veya araç çubuğundan açın."
+  },
+  "feat3Title": {
+    "message": "3. Görünüm Modları + Görsel OCR"
+  },
+  "feat3Desc": {
+    "message": "Orijinal, Çeviri, İki Dilli ve Katman modları arasında geçiş yapın ve görsellerden metin çıkarın."
+  },
+  "feat4Title": {
+    "message": "4. Oturum Kaydı ve Site Kuralları"
+  },
+  "feat4Desc": {
+    "message": "Oturumları otomatik kaydedin, kaldığınız yerden devam edin ve siteye göre dil/stil belirleyin."
+  },
+  "welcomeTitle": {
+    "message": "Smart Page Translator PRO’ya Hoş Geldiniz"
+  },
+  "welcomeSubtitle": {
+    "message": "İlk Karşılama Ekranı"
+  },
+  "welcomeHeadline": {
+    "message": "Smart Page Translator PRO’ya Hoş Geldiniz"
+  },
+  "welcomeBody": {
+    "message": "Uzantı tarayıcınıza başarıyla kuruldu. Artık herhangi bir web sayfasını tamamen çevirebilir veya metin seçip sağ tıklayarak anında çeviri ve sesli okuma alabilirsiniz."
+  },
+  "welcomeCtaSettings": {
+    "message": "Ayarlarınızı Şimdi Özelleştirin"
+  },
+  "welcomeQuickTipsTitle": {
+    "message": "Hızlı Çeviri Yöntemleri"
+  },
+  "tip1Title": {
+    "message": "1. Sağ Tık Menüsü"
+  },
+  "tip1Desc": {
+    "message": "Herhangi bir kelime veya paragrafı seçip sağ tıklayarak anında çevirin veya dinleyin ya da tüm sayfayı çevirmek için boş bir yere sağ tıklayın."
+  },
+  "tip2Title": {
+    "message": "2. Akıllı Yüzen Simge"
+  },
+  "tip2Desc": {
+    "message": "Sağ alt köşede görünür; istediğiniz yere sürükleyin ve Orijinal, Çeviri, İki Dilli ve Katman modları arasında geçiş yapın."
+  },
+  "langName_ar": {
+    "message": "Arapça"
+  },
+  "langName_en": {
+    "message": "İngilizce"
+  },
+  "langName_fr": {
+    "message": "Fransızca"
+  },
+  "langName_es": {
+    "message": "İspanyolca"
+  },
+  "langName_de": {
+    "message": "Almanca"
+  },
+  "langName_it": {
+    "message": "İtalyanca"
+  },
+  "langName_tr": {
+    "message": "Türkçe"
+  },
+  "langName_zh_CN": {
+    "message": "Çince (Basitleştirilmiş)"
+  },
+  "langName_ja": {
+    "message": "Japonca"
+  },
+  "langName_ko": {
+    "message": "Korece"
+  },
+  "langName_ru": {
+    "message": "Rusça"
+  },
+  "langName_pt": {
+    "message": "Portekizce"
+  },
+  "langName_nl": {
+    "message": "Felemenkçe"
+  },
+  "langName_hi": {
+    "message": "Hintçe"
+  },
+  "langName_id": {
+    "message": "Endonezce"
+  },
+  "btnHideQuickTitle": {
+    "message": "Yüzen simgeyi gizle"
+  },
+  "btnShowFloatingWidget": {
+    "message": "Yüzen simgeyi göster"
+  },
+  "ctxPageToggleWidget": {
+    "message": "✨ Yüzen simgeyi göster / gizle"
+  }
+}
