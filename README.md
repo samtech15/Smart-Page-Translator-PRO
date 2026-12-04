@@ -57,9 +57,9 @@ If you find Smart Page Translator PRO useful:
 
 Thank you for supporting independent development!
 
-🌐 Smart Page Translator PRO
+                                                                           🌐 Smart Page Translator PRO
 
-One Web. Every Language. No Boundaries.
+                                                                      One Web. Every Language. No Boundaries.
 
-✦ Developed with passion by SamABDENNOUR ✦
+                                                                    ✦ Developed with passion by SamABDENNOUR ✦
 
