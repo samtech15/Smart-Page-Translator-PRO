@@ -1,8 +1,0 @@
-{
-  "name": "Smart Page Translator",
-  "description": "إضافة ترجمة فورية ذكية لمتصفحي Chrome وBrave مع محاكاة حية وتحميل الحزمة الكاملة",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
